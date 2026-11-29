@@ -1,0 +1,68 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261129T133153",
+ "run_id": "46262802531",
+ "started_utc": "2026-11-29T12:32:30Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "0b0f30da4e6b065cfd67ce4a45c9e01f3eb78dd975b99d80d7c31b99e26cf470"
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "3ca7c011d66b3a80ba3601d7aefe905112c434b65c6ea8417eeb6f006a6f2878"
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "2c7ac17d361766165992a0f8a92c38e2d1e94e53214aee8e24f5c0394a8765a1"
+  },
+  {
+   "path": "ai-futures/shenzhen-ai-assisted-court-enforcement-human-decides/bild-1-480.jpg",
+   "sha256": "31222cb7406b890db844e6bc610863df51fe98e803974c2bee71b60f51f135e4"
+  },
+  {
+   "path": "ai-futures/shenzhen-ai-assisted-court-enforcement-human-decides/bild-1-480.webp",
+   "sha256": "7a0ca56e89dc1135486e93bc9de4d74c9e9557098b54d41243a802117677e97e"
+  },
+  {
+   "path": "ai-futures/shenzhen-ai-assisted-court-enforcement-human-decides/bild-1-800.jpg",
+   "sha256": "3c2129f8d89a4f4e143c6d887061f3a9de350862f961e991f544720e963f2a80"
+  },
+  {
+   "path": "ai-futures/shenzhen-ai-assisted-court-enforcement-human-decides/bild-1-800.webp",
+   "sha256": "09b5e63eaf5037d3141dc9f7fa1bf9c86e88a8054df593a1055a9be7fb06f99e"
+  },
+  {
+   "path": "ai-futures/shenzhen-ai-assisted-court-enforcement-human-decides/bild-1.jpg",
+   "sha256": "fa7187d61b7affc4f399c5e5b912be90297021cd388cbf00e6144fc64a7894eb"
+  },
+  {
+   "path": "ai-futures/shenzhen-ai-assisted-court-enforcement-human-decides/bild-1.webp",
+   "sha256": "fa56c9b20b0774750092c5f491fac6d4db2cfa39319a76912e987afe81075283"
+  },
+  {
+   "path": "ai-futures/shenzhen-ai-assisted-court-enforcement-human-decides/index.html",
+   "sha256": "ff288b85e083a0571be810e7c5dae5065b92677ca9001f53ddc761663c25441a"
+  },
+  {
+   "path": "index.html",
+   "sha256": "1fd9c2b49a289628d4da24ed1082d75dfe685318bb44e73fc2c7335d1c8bec26"
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "e66762b2a28d623c077df9ac66f3592ee41ca3b72964240a13279fe9a29b2a43"
+  },
+  {
+   "path": ".htaccess",
+   "sha256": "be82a1d3fe0a12302e17a7f9f44a86b6013032d5167b775ecae0fed3b23298c6"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "finished_utc": "2026-11-29T12:32:48Z"
+}
