@@ -1,0 +1,76 @@
+{
+ "id": "20261129T133153",
+ "files": [
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "0b0f30da4e6b065cfd67ce4a45c9e01f3eb78dd975b99d80d7c31b99e26cf470",
+   "size": 148400
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "3ca7c011d66b3a80ba3601d7aefe905112c434b65c6ea8417eeb6f006a6f2878",
+   "size": 34689
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "2c7ac17d361766165992a0f8a92c38e2d1e94e53214aee8e24f5c0394a8765a1",
+   "size": 40345
+  },
+  {
+   "path": "ai-futures/shenzhen-ai-assisted-court-enforcement-human-decides/bild-1-480.jpg",
+   "sha256": "31222cb7406b890db844e6bc610863df51fe98e803974c2bee71b60f51f135e4",
+   "size": 24669
+  },
+  {
+   "path": "ai-futures/shenzhen-ai-assisted-court-enforcement-human-decides/bild-1-480.webp",
+   "sha256": "7a0ca56e89dc1135486e93bc9de4d74c9e9557098b54d41243a802117677e97e",
+   "size": 13672
+  },
+  {
+   "path": "ai-futures/shenzhen-ai-assisted-court-enforcement-human-decides/bild-1-800.jpg",
+   "sha256": "3c2129f8d89a4f4e143c6d887061f3a9de350862f961e991f544720e963f2a80",
+   "size": 66430
+  },
+  {
+   "path": "ai-futures/shenzhen-ai-assisted-court-enforcement-human-decides/bild-1-800.webp",
+   "sha256": "09b5e63eaf5037d3141dc9f7fa1bf9c86e88a8054df593a1055a9be7fb06f99e",
+   "size": 37370
+  },
+  {
+   "path": "ai-futures/shenzhen-ai-assisted-court-enforcement-human-decides/bild-1.jpg",
+   "sha256": "fa7187d61b7affc4f399c5e5b912be90297021cd388cbf00e6144fc64a7894eb",
+   "size": 167776
+  },
+  {
+   "path": "ai-futures/shenzhen-ai-assisted-court-enforcement-human-decides/bild-1.webp",
+   "sha256": "fa56c9b20b0774750092c5f491fac6d4db2cfa39319a76912e987afe81075283",
+   "size": 86342
+  },
+  {
+   "path": "ai-futures/shenzhen-ai-assisted-court-enforcement-human-decides/index.html",
+   "sha256": "ff288b85e083a0571be810e7c5dae5065b92677ca9001f53ddc761663c25441a",
+   "size": 19057
+  },
+  {
+   "path": "index.html",
+   "sha256": "1fd9c2b49a289628d4da24ed1082d75dfe685318bb44e73fc2c7335d1c8bec26",
+   "size": 8473
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "e66762b2a28d623c077df9ac66f3592ee41ca3b72964240a13279fe9a29b2a43",
+   "size": 7200
+  },
+  {
+   "path": ".htaccess",
+   "sha256": "be82a1d3fe0a12302e17a7f9f44a86b6013032d5167b775ecae0fed3b23298c6",
+   "size": 28180
+  }
+ ],
+ "chunks": [
+  "part-000.b64",
+  "part-001.b64"
+ ],
+ "tgz_sha256": "3ba9d1fd89734efbb2b7bd44cc1052ab0763131394590518b865851b2194687d",
+ "tgz_bytes": 461752
+}
