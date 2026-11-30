@@ -1,0 +1,68 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261130T051748",
+ "run_id": "46352387006",
+ "started_utc": "2026-11-30T04:18:18Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "4c19e2a84dfef33ea1277b6b7265c188bc1caf085e4f558f1013385fbb7a36c1"
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "36b929f20173ba24ca36166d01f138e29af0ba36a8697aea768b52d8c88caebe"
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "b041f72d562fc2fe0b704589ab8d67c45300c71fbede21e696bc297e4a292857"
+  },
+  {
+   "path": "ai-futures/turkey-koc-ai-tournament-middle-school-pupils/bild-1-480.jpg",
+   "sha256": "afaa304349b498bee1fe4afbff545c569a44493ca70f73a0ec07069cac2ffaeb"
+  },
+  {
+   "path": "ai-futures/turkey-koc-ai-tournament-middle-school-pupils/bild-1-480.webp",
+   "sha256": "2f6e943b0e82a3dbb00ff674c666964d19fc7f39ce85796d359f8f2afc8b08af"
+  },
+  {
+   "path": "ai-futures/turkey-koc-ai-tournament-middle-school-pupils/bild-1-800.jpg",
+   "sha256": "02b47b0263d07d83ae8cb26581d1c793e02c69e841b1c288a91b2548ccdaf70e"
+  },
+  {
+   "path": "ai-futures/turkey-koc-ai-tournament-middle-school-pupils/bild-1-800.webp",
+   "sha256": "3de5a6873612379b356078126274fa6c082e42d76e10cc21af83739e05e84ded"
+  },
+  {
+   "path": "ai-futures/turkey-koc-ai-tournament-middle-school-pupils/bild-1.jpg",
+   "sha256": "753d37aac5d4acd1ca5e9a4a96e6239be55ce0962855d11bcc17ba824db75d41"
+  },
+  {
+   "path": "ai-futures/turkey-koc-ai-tournament-middle-school-pupils/bild-1.webp",
+   "sha256": "55cbac3abcc710c961df693d5e0486d797811d982a51cb6a6f8e4828e2fb8319"
+  },
+  {
+   "path": "ai-futures/turkey-koc-ai-tournament-middle-school-pupils/index.html",
+   "sha256": "580673bd04cde3b0d9a7e4a4eb4503ea53233afaf07cbe5943801141e2d7e141"
+  },
+  {
+   "path": "index.html",
+   "sha256": "96f1cd09b7f2e9b4062946156e79168f314aef1bdd7fe160549c5fb96b7bf8d5"
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "ffa4fefe8bf7c719e51b97f6c1b4163ff8563ed847402b045509be9a8c642f89"
+  },
+  {
+   "path": ".htaccess",
+   "sha256": "bd1c8c4e6af35d8471c980d9824c5c882b67e74fb67e1f4f6b5a8b7d24d457d4"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "finished_utc": "2026-11-30T04:18:33Z"
+}
