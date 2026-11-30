@@ -1,0 +1,15 @@
+{
+ "id": "20261130T132801",
+ "files": [
+  {
+   "path": "ai-futures/turkey-koc-ai-tournament-middle-school-pupils/index.html",
+   "sha256": "166ec0db33f5f92e57443057847aeee228530af95b2ff23f79e5970286fd5aee",
+   "size": 16271
+  }
+ ],
+ "chunks": [
+  "part-000.b64"
+ ],
+ "tgz_sha256": "c9c540f3edb318bfd68eebea66b0a2ec3b401fdfbd0bf0793f62b3fb0a9b8260",
+ "tgz_bytes": 5749
+}
