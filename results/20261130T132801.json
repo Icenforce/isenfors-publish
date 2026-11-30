@@ -1,0 +1,20 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261130T132801",
+ "run_id": "46418954390",
+ "started_utc": "2026-11-30T12:28:27Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/turkey-koc-ai-tournament-middle-school-pupils/index.html",
+   "sha256": "166ec0db33f5f92e57443057847aeee228530af95b2ff23f79e5970286fd5aee"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "finished_utc": "2026-11-30T12:28:31Z"
+}
