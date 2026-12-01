@@ -1,0 +1,76 @@
+{
+ "id": "20261201T052501",
+ "files": [
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "a6e1070e352b0d24f13a545fcb1fdd50569501e34bf9e92295648eb4304f8acb",
+   "size": 152534
+  },
+  {
+   "path": "ai-futures/france-has-cnil-ai-care-guide-patient-notice/bild-1-480.jpg",
+   "sha256": "7f92cc2bcfc0279676bd43d20f0aa4c82f6b9dcb4282ccd5e3157817b167ddd8",
+   "size": 28663
+  },
+  {
+   "path": "ai-futures/france-has-cnil-ai-care-guide-patient-notice/bild-1-480.webp",
+   "sha256": "267238188258c4981c41af9fa9809b81212479af80960c6a0b0a73a3291ad2d7",
+   "size": 16340
+  },
+  {
+   "path": "ai-futures/france-has-cnil-ai-care-guide-patient-notice/bild-1-800.jpg",
+   "sha256": "8504acf9761f94562db8120396d968abfe46978c27c914f1c273e537093d03a3",
+   "size": 68821
+  },
+  {
+   "path": "ai-futures/france-has-cnil-ai-care-guide-patient-notice/bild-1-800.webp",
+   "sha256": "6826b0363c58c8703299aa1cd8251a08398a6d7a0478f10fb981914f8c1a9e00",
+   "size": 34932
+  },
+  {
+   "path": "ai-futures/france-has-cnil-ai-care-guide-patient-notice/bild-1.jpg",
+   "sha256": "291f33ec2eecc19156576e7455d0dd690fe61b90fd89cf5c4ea41dd367bf9bfb",
+   "size": 153788
+  },
+  {
+   "path": "ai-futures/france-has-cnil-ai-care-guide-patient-notice/bild-1.webp",
+   "sha256": "4d9ff3931d1e5e15e287ac40a078bc71a20148b2f40b85e085f8176c1e8e4c76",
+   "size": 70528
+  },
+  {
+   "path": "ai-futures/france-has-cnil-ai-care-guide-patient-notice/index.html",
+   "sha256": "53c68899480ae103a68fb2476b99db30951fac742689cbf3ac061fe60ebd43d6",
+   "size": 19243
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "aaed1c8d3e903870aa764fbbb7d4e2a1fe62274b21ebb71d874faa6c443b3581",
+   "size": 36129
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "01b8e0ad8c695739f448b2fc15fbbca543998bb7f5a14d48dcc705bfd793f54f",
+   "size": 42121
+  },
+  {
+   "path": "index.html",
+   "sha256": "d1286f7430f77b39afabe1eb94bc39b59167f4e00516e6f018122e1e90a169ae",
+   "size": 8422
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "fab38e76c1d3f553a27f776e25a3db0be93733833d62a379b06a2c8dcb2e1732",
+   "size": 7397
+  },
+  {
+   "path": ".htaccess",
+   "sha256": "8200e8734ad51e327e39078dde3d6a6623b6c7b9113695ec3a76286b6eddfb6d",
+   "size": 28906
+  }
+ ],
+ "chunks": [
+  "part-000.b64",
+  "part-001.b64"
+ ],
+ "tgz_sha256": "9e60c7f598ef694200b403b5bcceb987f66867ac919022191ba1bda05fc58efb",
+ "tgz_bytes": 441516
+}
