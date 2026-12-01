@@ -1,0 +1,15 @@
+{
+ "id": "20261201T133421",
+ "files": [
+  {
+   "path": "ai-futures/france-has-cnil-ai-care-guide-patient-notice/index.html",
+   "sha256": "20b8014b888e6a952374fce6c20c1e967dba8c5bcdb77a8a1588acda2eb5d365",
+   "size": 20633
+  }
+ ],
+ "chunks": [
+  "part-000.b64"
+ ],
+ "tgz_sha256": "3b92fde5b1cc37e6b4354d53e2e9d604e6a42dfd2c93d5ca8d2db188231f3ace",
+ "tgz_bytes": 7390
+}
