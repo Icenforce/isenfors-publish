@@ -1,0 +1,20 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261201T133421",
+ "run_id": "46647517132",
+ "started_utc": "2026-12-01T12:34:50Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/france-has-cnil-ai-care-guide-patient-notice/index.html",
+   "sha256": "20b8014b888e6a952374fce6c20c1e967dba8c5bcdb77a8a1588acda2eb5d365"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "finished_utc": "2026-12-01T12:34:55Z"
+}
