@@ -1,0 +1,76 @@
+{
+ "id": "20261202T052538",
+ "files": [
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "66c5a9deeef1fd178f96677633a1403a3daa5365adcb1421333089e50482592d",
+   "size": 154556
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "90e9d3cd4ebb56aa5c896c458367adb49ca18212ba1ab5163bdf916cffee28cc",
+   "size": 36777
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "85bf4f3cd9e56cd7a7b8ea9aa970c099d83c4143eaf55cf2344b4594b670efc0",
+   "size": 42938
+  },
+  {
+   "path": "ai-futures/tokyo-physical-ai-drone-security-trial-city-hall/bild-1-480.jpg",
+   "sha256": "ea7eb5fad7168c1d47a5e3719935fd6248abbc8bd0ed6cbc0fdf00a0b4f1f599",
+   "size": 21565
+  },
+  {
+   "path": "ai-futures/tokyo-physical-ai-drone-security-trial-city-hall/bild-1-480.webp",
+   "sha256": "a277df0d89f4683659ef70425c0b5c57f174bf535e8054fd5b4da0385c527dea",
+   "size": 9746
+  },
+  {
+   "path": "ai-futures/tokyo-physical-ai-drone-security-trial-city-hall/bild-1-800.jpg",
+   "sha256": "e9537a7a844df3debcbfd63768ffd440e869c1786af642c086e9f941bcc894fb",
+   "size": 54823
+  },
+  {
+   "path": "ai-futures/tokyo-physical-ai-drone-security-trial-city-hall/bild-1-800.webp",
+   "sha256": "2f979dc53dab21b48f911eac08bf649adf5d2d236150283602fe5f91f323f3e7",
+   "size": 23750
+  },
+  {
+   "path": "ai-futures/tokyo-physical-ai-drone-security-trial-city-hall/bild-1.jpg",
+   "sha256": "a75e33a99d63594832dcc0ec85b12374998f788e8bed52eb85c0ad0da4669801",
+   "size": 128359
+  },
+  {
+   "path": "ai-futures/tokyo-physical-ai-drone-security-trial-city-hall/bild-1.webp",
+   "sha256": "8c3c19605fa42845f2c85ef7f789e7717c444f5771a3965fec078a2c7677f145",
+   "size": 51340
+  },
+  {
+   "path": "ai-futures/tokyo-physical-ai-drone-security-trial-city-hall/index.html",
+   "sha256": "0339b5fd3467407f16b4a530b5376c36e820ca4e222e3655133063c441a99eea",
+   "size": 15260
+  },
+  {
+   "path": "index.html",
+   "sha256": "b745efc0b99a4d9a209f30ddbe962e16ff6904ed41cc523e01d832e99680b73f",
+   "size": 8434
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "6c8651995edd802aa2eaf4a0e4a7a290b1b4a8773481aae5315c478d05d0065b",
+   "size": 7499
+  },
+  {
+   "path": ".htaccess",
+   "sha256": "e9ec31ea5995c09188599512e2b228244e42e7bd274638fbc171c0c673aa146d",
+   "size": 29284
+  }
+ ],
+ "chunks": [
+  "part-000.b64",
+  "part-001.b64"
+ ],
+ "tgz_sha256": "aec5047d4f9178b3a635c0e7a0d4493b4898a805b5e89b471b6984ffc4f5f71e",
+ "tgz_bytes": 357884
+}
