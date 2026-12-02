@@ -1,0 +1,11 @@
+{
+ "status": "FAILED",
+ "bundle": "20261202T052538",
+ "run_id": "46809812122",
+ "started_utc": "2026-12-02T04:26:08Z",
+ "uploaded": [],
+ "reason": "sftp error: SSHException",
+ "check_only": false,
+ "root_secret_set": false,
+ "finished_utc": "2026-12-02T04:28:23Z"
+}
