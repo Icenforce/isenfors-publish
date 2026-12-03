@@ -1,0 +1,96 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261203T052251",
+ "run_id": "47034855634",
+ "started_utc": "2026-12-03T04:23:18Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/beijing-fengtai-school-ai-over-dependence-rules/bild-1-480.jpg",
+   "sha256": "9b7f3da9b8f8003a7baae210f1afab2f0bb46feac85c2e1dd24cf5fdabbf7429"
+  },
+  {
+   "path": "ai-futures/beijing-fengtai-school-ai-over-dependence-rules/bild-1-480.webp",
+   "sha256": "57e6e158068a96f7ba8a94236e3ce9bedc8998f047bc898012a8f60091231d57"
+  },
+  {
+   "path": "ai-futures/beijing-fengtai-school-ai-over-dependence-rules/bild-1-800.jpg",
+   "sha256": "40846ae2a8d7e0dc9fac36dadd4eddca36174ab1fa7028780e39db6a98580e0a"
+  },
+  {
+   "path": "ai-futures/beijing-fengtai-school-ai-over-dependence-rules/bild-1-800.webp",
+   "sha256": "42e0bb284201945a712cf0176c7a3a598604b14b4bd68124533e98708eae4297"
+  },
+  {
+   "path": "ai-futures/beijing-fengtai-school-ai-over-dependence-rules/bild-1.jpg",
+   "sha256": "6b46f7ac8fe9b1adc10185e571c3c74fcd1c5a88bbec34732fb9bd7303aa9c5c"
+  },
+  {
+   "path": "ai-futures/beijing-fengtai-school-ai-over-dependence-rules/bild-1.webp",
+   "sha256": "99e8c78b1ce4a83a7591b35ac560a58871de8c000fab94f28c83d20f8f697673"
+  },
+  {
+   "path": "ai-futures/beijing-fengtai-school-ai-over-dependence-rules/index.html",
+   "sha256": "e2caeff8df28263d216a08de1a979ad5729eaf22ba1b2c514c4596d23c7e6174"
+  },
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "1cbe54ec008b8a00d9d5c685e3d0d7d17791e607fedafc6a8872c8b609c1a137"
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "98668bdba19b9d36a69f31d225474378216925ad6e9a7683891b8f915954a4a7"
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "9c3c215cfaf77b5ae33920ad4d239f0abe4ab0b1958c3498df64e7901cd54a6d"
+  },
+  {
+   "path": "ai-futures/tokyo-physical-ai-drone-security-trial-city-hall/bild-1-480.jpg",
+   "sha256": "ea7eb5fad7168c1d47a5e3719935fd6248abbc8bd0ed6cbc0fdf00a0b4f1f599"
+  },
+  {
+   "path": "ai-futures/tokyo-physical-ai-drone-security-trial-city-hall/bild-1-480.webp",
+   "sha256": "a277df0d89f4683659ef70425c0b5c57f174bf535e8054fd5b4da0385c527dea"
+  },
+  {
+   "path": "ai-futures/tokyo-physical-ai-drone-security-trial-city-hall/bild-1-800.jpg",
+   "sha256": "e9537a7a844df3debcbfd63768ffd440e869c1786af642c086e9f941bcc894fb"
+  },
+  {
+   "path": "ai-futures/tokyo-physical-ai-drone-security-trial-city-hall/bild-1-800.webp",
+   "sha256": "2f979dc53dab21b48f911eac08bf649adf5d2d236150283602fe5f91f323f3e7"
+  },
+  {
+   "path": "ai-futures/tokyo-physical-ai-drone-security-trial-city-hall/bild-1.jpg",
+   "sha256": "a75e33a99d63594832dcc0ec85b12374998f788e8bed52eb85c0ad0da4669801"
+  },
+  {
+   "path": "ai-futures/tokyo-physical-ai-drone-security-trial-city-hall/bild-1.webp",
+   "sha256": "8c3c19605fa42845f2c85ef7f789e7717c444f5771a3965fec078a2c7677f145"
+  },
+  {
+   "path": "ai-futures/tokyo-physical-ai-drone-security-trial-city-hall/index.html",
+   "sha256": "0339b5fd3467407f16b4a530b5376c36e820ca4e222e3655133063c441a99eea"
+  },
+  {
+   "path": "index.html",
+   "sha256": "cb54b6853cd29e5ffa7cbf3b32665b677398aab4e18686576a7861b4d4f0b71d"
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "642d52c8682b376ba5f8372661b539c44d565fbad37101cf020a0bea92a653b9"
+  },
+  {
+   "path": ".htaccess",
+   "sha256": "1b513690dd3b926e0fb6c3706c707ff85d07ff14aa8d3df08dd8a936f74499ed"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "finished_utc": "2026-12-03T04:23:43Z"
+}
