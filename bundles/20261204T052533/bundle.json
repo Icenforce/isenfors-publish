@@ -1,0 +1,76 @@
+{
+ "id": "20261204T052533",
+ "files": [
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "1128470a52266e5ec202f42f913705df989a23cee0f9130cdedab131429b1fd6",
+   "size": 158873
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "35944526d59d819f999dd60c7b75dd1b5126059f7163bee2be962905f09ab3fc",
+   "size": 38060
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "e7e6b1f8ef75f1ec23037204e4af00c44985a7516c7831ab5ba69234ec5e6eca",
+   "size": 44546
+  },
+  {
+   "path": "ai-futures/turkey-bik-ai-news-not-original-official-ads/bild-1-480.jpg",
+   "sha256": "fda0fca9108a8ed141e1f3dd06ed5741711d1361d7155f21e89bb9d46d05abd0",
+   "size": 28601
+  },
+  {
+   "path": "ai-futures/turkey-bik-ai-news-not-original-official-ads/bild-1-480.webp",
+   "sha256": "4544e6c52d3a2fd2921c0eeb1d2814de8f7be4ad6f23092d8a4faa74caba7c75",
+   "size": 17766
+  },
+  {
+   "path": "ai-futures/turkey-bik-ai-news-not-original-official-ads/bild-1-800.jpg",
+   "sha256": "dff08152a70d15030064c762a3d1ee3122bf3dfe9e72f3bee31fd79264883fb6",
+   "size": 75130
+  },
+  {
+   "path": "ai-futures/turkey-bik-ai-news-not-original-official-ads/bild-1-800.webp",
+   "sha256": "844ea136fda9caa548694ccfcc09ccaf50cebe40634ed5d1488e1b04778637c8",
+   "size": 45316
+  },
+  {
+   "path": "ai-futures/turkey-bik-ai-news-not-original-official-ads/bild-1.jpg",
+   "sha256": "9855daa374b6324ea955d4dc346fd953ca3facbee3f2917ab13fb7c2c7adca7f",
+   "size": 180084
+  },
+  {
+   "path": "ai-futures/turkey-bik-ai-news-not-original-official-ads/bild-1.webp",
+   "sha256": "40578512c76fb0eeade0f5efc9eab34f49989362858cd142bcc7eb196da00460",
+   "size": 96316
+  },
+  {
+   "path": "ai-futures/turkey-bik-ai-news-not-original-official-ads/index.html",
+   "sha256": "124fd986306e3e6d1df6ecdf02faa1bea089b7125f8433e482f58c87b2b555bb",
+   "size": 15069
+  },
+  {
+   "path": "index.html",
+   "sha256": "e47a0febd7be55c792924ce079ea6ec159ea81b971a7d0ec6bcc51b3f7e69950",
+   "size": 8436
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "9e9cf654ec4949f02b0a3210e827e7a0b344ed32c3635b56ce2191ab4f3b834b",
+   "size": 7698
+  },
+  {
+   "path": ".htaccess",
+   "sha256": "9d7b836d56050772cbb98586d4468e5ba8b00ee53007e1e0dc15a0aff564bf69",
+   "size": 30018
+  }
+ ],
+ "chunks": [
+  "part-000.b64",
+  "part-001.b64"
+ ],
+ "tgz_sha256": "4de22d4f60022af95cba45bda0afc21141fb59a75e20c290097a4c4b69cbd0b3",
+ "tgz_bytes": 512736
+}
