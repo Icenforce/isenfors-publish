@@ -1,0 +1,68 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261205T051810",
+ "run_id": "47487245311",
+ "started_utc": "2026-12-05T06:07:08Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "d2be33d44099ebb06db684a5390f223a95d544bd28a6d674c5c0f418cf7b9628"
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "4c76e64dc60d740905253bb6bd6894d2181b3317c42d1cad372a8b99cf59c241"
+  },
+  {
+   "path": "ai-futures/mercosur-presidents-ai-education-declaration-montevideo/bild-1-480.jpg",
+   "sha256": "620932fb473f35a3e641cbdb348f87513fa482991317cc4d86740ad24c03789a"
+  },
+  {
+   "path": "ai-futures/mercosur-presidents-ai-education-declaration-montevideo/bild-1-480.webp",
+   "sha256": "12e95d18efe8595f483d47129b6b31ba4689384c2523cb3f6d325be48c946598"
+  },
+  {
+   "path": "ai-futures/mercosur-presidents-ai-education-declaration-montevideo/bild-1-800.jpg",
+   "sha256": "d47e7f6a16ce52b82c706d259a7f74bdca85d2d8d502e5c91dd945212359a960"
+  },
+  {
+   "path": "ai-futures/mercosur-presidents-ai-education-declaration-montevideo/bild-1-800.webp",
+   "sha256": "b06a331d8b5a43e3bacd18070b683f3140e63c24f59864177bca27d61caa4907"
+  },
+  {
+   "path": "ai-futures/mercosur-presidents-ai-education-declaration-montevideo/bild-1.jpg",
+   "sha256": "0780e6c536513dfac2bffd976115ab564eae0d3af49a6ada81e88bd4606ea840"
+  },
+  {
+   "path": "ai-futures/mercosur-presidents-ai-education-declaration-montevideo/bild-1.webp",
+   "sha256": "78f072182dba29b03adf6df42e6a56f50312a057811f83676df5c406dc71fe95"
+  },
+  {
+   "path": "ai-futures/mercosur-presidents-ai-education-declaration-montevideo/index.html",
+   "sha256": "65f37905f20f6e3dc9bcf20c21784ad791d8fd79920bd90dae7f70a805dbea28"
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "cd16b4c0f6eaa23ce84d8f9212538ef6bac08191f57a9697b7768e3b7aac1d1c"
+  },
+  {
+   "path": "index.html",
+   "sha256": "a95ede576dfa3540186ebf2e9c49b8eb1b9ef9512402622d51f6af3e381d5f24"
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "bbd3995de362a41468299d1a1e867b2bebbed4ccab96705d8bc0c69310542d6b"
+  },
+  {
+   "path": ".htaccess",
+   "sha256": "8bf089b0e3ea4a6d8fed40e5f58051d4da1b87060cdca9543d035eeee8a23b1a"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "finished_utc": "2026-12-05T06:07:25Z"
+}
