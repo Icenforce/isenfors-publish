@@ -1,0 +1,68 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261206T051741",
+ "run_id": "47607531921",
+ "started_utc": "2026-12-06T04:18:18Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "3d34fa6195881eebaf980c459516aa3442996e0e273ede616962d2778145dada"
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "ff28b714decd27fc28d81f9e6f49ee32591ebd7c7642606e092d7a3146047bdd"
+  },
+  {
+   "path": "ai-futures/italy-ai-work-strategy-training-share-bargaining/bild-1-480.jpg",
+   "sha256": "ad08bb626b58ab21d21308ccd81c1d46c40e6ca59c0d65878520e61b09b7aa55"
+  },
+  {
+   "path": "ai-futures/italy-ai-work-strategy-training-share-bargaining/bild-1-480.webp",
+   "sha256": "d3dee0c81feffb37ca7832502ed1aac6b8d9e71e03572331a03f0b9c3a76ca0a"
+  },
+  {
+   "path": "ai-futures/italy-ai-work-strategy-training-share-bargaining/bild-1-800.jpg",
+   "sha256": "23d0fc7f7084af9d012b0feac60a474e6e2ba1a75a0fac586b8c33aff4a7c8b3"
+  },
+  {
+   "path": "ai-futures/italy-ai-work-strategy-training-share-bargaining/bild-1-800.webp",
+   "sha256": "99de815b6ffc73788e39184a1206b3b068030040b284600875b0a356362d5953"
+  },
+  {
+   "path": "ai-futures/italy-ai-work-strategy-training-share-bargaining/bild-1.jpg",
+   "sha256": "b31c1a545c2116b4cac74a8498baff32b4d7835d74920e6a44d68200078b388d"
+  },
+  {
+   "path": "ai-futures/italy-ai-work-strategy-training-share-bargaining/bild-1.webp",
+   "sha256": "c31dff780fde0dc4124f9a60c29fb23438133dda041b560b77ed4cf37c814467"
+  },
+  {
+   "path": "ai-futures/italy-ai-work-strategy-training-share-bargaining/index.html",
+   "sha256": "d5debd30f6223fe8d39135f2df95144582c1bf200d39ffd35c47c48dfea99245"
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "54c0141a36c38ca5b26094a2943632614bf29d1776413751fdc7fe168d6bf016"
+  },
+  {
+   "path": "index.html",
+   "sha256": "1e94ac85d8638f3881a3ce176bb9fc69f9d29ddd873e19d2ce00a41a53ccffb5"
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "aa023ceba70515f4296dcebeaa7bf79ed8e623fdc90dcd0804dec0a695b2511a"
+  },
+  {
+   "path": ".htaccess",
+   "sha256": "262fdc8dc1f171e752f20d3f12ffc71bd6f96eb822f932bc7318cd01dc07b6b0"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "finished_utc": "2026-12-06T04:18:36Z"
+}
