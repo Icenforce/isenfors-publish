@@ -1,0 +1,77 @@
+{
+ "id": "20261207T052552",
+ "files": [
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "cca3dcfdd64a4fe20914e1ac29423f61f660078e57f7343e776b90d2cdbfd122",
+   "size": 165615
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "567fc247f6c178a1b15703bf428452895051d7c0dfabc3e0e8e8a5f9f553fdc0",
+   "size": 40153
+  },
+  {
+   "path": "ai-futures/kazakhstan-ai-platform-small-rural-schools-first/bild-1-480.jpg",
+   "sha256": "cef7dd71f91573774497381009b1cc2225155c0dac55a3d69edca74616b45cf1",
+   "size": 32695
+  },
+  {
+   "path": "ai-futures/kazakhstan-ai-platform-small-rural-schools-first/bild-1-480.webp",
+   "sha256": "2f387d30b2e53e01c42dab0868bd187a6e2fde0ddbf7ce3abd8ed0716fdceb38",
+   "size": 22974
+  },
+  {
+   "path": "ai-futures/kazakhstan-ai-platform-small-rural-schools-first/bild-1-800.jpg",
+   "sha256": "c3f06bf15f4b2377f7ae37b96db30138b0c6a94b8b2b720daef93fdd677f21e6",
+   "size": 83362
+  },
+  {
+   "path": "ai-futures/kazakhstan-ai-platform-small-rural-schools-first/bild-1-800.webp",
+   "sha256": "798cb5da269cde0138ee2dbd6cd0026367bf87a887a1f5eee22823d20f03fcde",
+   "size": 54468
+  },
+  {
+   "path": "ai-futures/kazakhstan-ai-platform-small-rural-schools-first/bild-1.jpg",
+   "sha256": "857343a1522018bb22ab0b28590048a0d8db4294739ae1bd723fadd15b699119",
+   "size": 186941
+  },
+  {
+   "path": "ai-futures/kazakhstan-ai-platform-small-rural-schools-first/bild-1.webp",
+   "sha256": "3a7d446912bab55df15c438ca274b62787421e5192e1b298fda465bc45f5f406",
+   "size": 106400
+  },
+  {
+   "path": "ai-futures/kazakhstan-ai-platform-small-rural-schools-first/index.html",
+   "sha256": "efc27e872407deef36581265a842078fc5dfd25d86962c2670385466fcbcf5df",
+   "size": 16662
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "8b8a36ea02cc12f6d870946d1f1b07faf6cfd2a8d1dd13b3056b1cf366d005ea",
+   "size": 47161
+  },
+  {
+   "path": "index.html",
+   "sha256": "5d3b618534d1b221f7abdee4ce4809a21e0e745a67a399f1ddd2168d14b55e6d",
+   "size": 8437
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "71e20f12c2369a7bb128cd579a8bdde4bd885ce070603af00bc5212f34755679",
+   "size": 8011
+  },
+  {
+   "path": ".htaccess",
+   "sha256": "b73abd9597f0b7827e25b0843a583ab091f09b6e4f7b338a596cc5eb796d5baf",
+   "size": 31172
+  }
+ ],
+ "chunks": [
+  "part-000.b64",
+  "part-001.b64",
+  "part-002.b64"
+ ],
+ "tgz_sha256": "c0ae6e179eba3eaab56f25838cfd561c9b48c424903cd110a939434614bb5420",
+ "tgz_bytes": 562029
+}
