@@ -1,0 +1,68 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261208T052751",
+ "run_id": "47986807096",
+ "started_utc": "2026-12-08T04:28:27Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "fd14a3ae457c7d085e00e1f9a90459425ae2ab7543193928dd1c79931311c730"
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "821f8c05aa78fe694c6f2befe3fb8c723b24b104f6c569d06c09db5289920338"
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "18f8d91b59c50a09ae47e535e59143024b25d0f2fddd95b671a23fed2c97e31a"
+  },
+  {
+   "path": "ai-futures/ukraine-statistics-service-draft-ai-policy-official-numbers/bild-1-480.jpg",
+   "sha256": "681cacff2b1afedada7be3b622d9822e88b7f28f0b0512f9d33ed3633f3c98cc"
+  },
+  {
+   "path": "ai-futures/ukraine-statistics-service-draft-ai-policy-official-numbers/bild-1-480.webp",
+   "sha256": "b94bf487323704b37cb99642105ca265d61ec557d084629257eec283d426b0d0"
+  },
+  {
+   "path": "ai-futures/ukraine-statistics-service-draft-ai-policy-official-numbers/bild-1-800.jpg",
+   "sha256": "a703308c4fab529979eb1695a09db5bb72379af1d0e5d53396571d2c6ba03487"
+  },
+  {
+   "path": "ai-futures/ukraine-statistics-service-draft-ai-policy-official-numbers/bild-1-800.webp",
+   "sha256": "f1f8d80360bf2247733cf19dd54e3755ff2644fbb11aabb53f72429948510132"
+  },
+  {
+   "path": "ai-futures/ukraine-statistics-service-draft-ai-policy-official-numbers/bild-1.jpg",
+   "sha256": "59862f088bdf6b04a9ebe80123e050478b58e5a0de95b405bbc5d252b453491a"
+  },
+  {
+   "path": "ai-futures/ukraine-statistics-service-draft-ai-policy-official-numbers/bild-1.webp",
+   "sha256": "1f3ba82bccf01412517dd69a58402ec70e382d6c9a691977ed679de07ac515b4"
+  },
+  {
+   "path": "ai-futures/ukraine-statistics-service-draft-ai-policy-official-numbers/index.html",
+   "sha256": "3a4122b3de673993aec9896f2ed5b88eb72fe6f04f5d9e35ed163853c188f28c"
+  },
+  {
+   "path": "index.html",
+   "sha256": "42847f7858b578f5bc2a7a911cdfac99b496a73bb490b9b2e1e61d67e887427d"
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "45d6426d67a08541107e8097826eadccf68fd07155276ed36b92171c92a71886"
+  },
+  {
+   "path": ".htaccess",
+   "sha256": "5346956f84abcc2b4e5209a280654bfa2a7ecc35ad2a6d3487301c510271e5e3"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "finished_utc": "2026-12-08T04:28:41Z"
+}
