@@ -1,0 +1,68 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261209T053005",
+ "run_id": "48228991677",
+ "started_utc": "2026-12-09T04:30:35Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "b20ecfe359b88938fff994035e0a0952d974aa691e7c793f018a7c1cf19a393d"
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "7b2406f978108f4c12745b3d44dc3fdb53a4aea2390c7e45ecdcd672c096869b"
+  },
+  {
+   "path": "ai-futures/korea-bill-ai-transition-fund-layoff-reporting/bild-1-480.jpg",
+   "sha256": "006977604775effb4120cc367103bfd1289b043cefe739a117da506c805677e8"
+  },
+  {
+   "path": "ai-futures/korea-bill-ai-transition-fund-layoff-reporting/bild-1-480.webp",
+   "sha256": "a39639dbd3325d61698769c86493bf43c95b853fd80f2cb4f989647bc025a8a0"
+  },
+  {
+   "path": "ai-futures/korea-bill-ai-transition-fund-layoff-reporting/bild-1-800.jpg",
+   "sha256": "6effdcf02326def922608b061df2e279c57b0f63922dea08617d4a6e412565cb"
+  },
+  {
+   "path": "ai-futures/korea-bill-ai-transition-fund-layoff-reporting/bild-1-800.webp",
+   "sha256": "933479e61f039db962dae3fd9ea9895b99c7ac09c554a1ee7eb96b4e0e6f5249"
+  },
+  {
+   "path": "ai-futures/korea-bill-ai-transition-fund-layoff-reporting/bild-1.jpg",
+   "sha256": "8fd792e75750681bee027452841adc00316fff93998ceef952293bccbf1cbe54"
+  },
+  {
+   "path": "ai-futures/korea-bill-ai-transition-fund-layoff-reporting/bild-1.webp",
+   "sha256": "af5e66368497fa35a3aebff674a345448af5a475e6b1431f35537fc85e8e5983"
+  },
+  {
+   "path": "ai-futures/korea-bill-ai-transition-fund-layoff-reporting/index.html",
+   "sha256": "23f045e258acbf103cb4ba6c10835e1bbcba45dd6bd0085d532fc9aa56801a16"
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "a435303062bf1ef73eae60d06638fb6b3ec6945ecb50125c9bd18add1246585d"
+  },
+  {
+   "path": "index.html",
+   "sha256": "d3a57c8ff51d2458aa11eb26ea605c3650ca071ba632597526025eeb289b84ce"
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "f2660b9bd4d392f495d855ded65ff60d720fadd8c9490cd7b0b617f8f0acce72"
+  },
+  {
+   "path": ".htaccess",
+   "sha256": "4ca49915c1e21732a975cfb7b4ddeebf97a6d0eff493cbecef547b3e297f64fb"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "finished_utc": "2026-12-09T04:30:53Z"
+}
