@@ -1,0 +1,76 @@
+{
+ "id": "20261209T053005",
+ "files": [
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "b20ecfe359b88938fff994035e0a0952d974aa691e7c793f018a7c1cf19a393d",
+   "size": 170180
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "7b2406f978108f4c12745b3d44dc3fdb53a4aea2390c7e45ecdcd672c096869b",
+   "size": 41594
+  },
+  {
+   "path": "ai-futures/korea-bill-ai-transition-fund-layoff-reporting/bild-1-480.jpg",
+   "sha256": "006977604775effb4120cc367103bfd1289b043cefe739a117da506c805677e8",
+   "size": 25180
+  },
+  {
+   "path": "ai-futures/korea-bill-ai-transition-fund-layoff-reporting/bild-1-480.webp",
+   "sha256": "a39639dbd3325d61698769c86493bf43c95b853fd80f2cb4f989647bc025a8a0",
+   "size": 13938
+  },
+  {
+   "path": "ai-futures/korea-bill-ai-transition-fund-layoff-reporting/bild-1-800.jpg",
+   "sha256": "6effdcf02326def922608b061df2e279c57b0f63922dea08617d4a6e412565cb",
+   "size": 58004
+  },
+  {
+   "path": "ai-futures/korea-bill-ai-transition-fund-layoff-reporting/bild-1-800.webp",
+   "sha256": "933479e61f039db962dae3fd9ea9895b99c7ac09c554a1ee7eb96b4e0e6f5249",
+   "size": 28268
+  },
+  {
+   "path": "ai-futures/korea-bill-ai-transition-fund-layoff-reporting/bild-1.jpg",
+   "sha256": "8fd792e75750681bee027452841adc00316fff93998ceef952293bccbf1cbe54",
+   "size": 125553
+  },
+  {
+   "path": "ai-futures/korea-bill-ai-transition-fund-layoff-reporting/bild-1.webp",
+   "sha256": "af5e66368497fa35a3aebff674a345448af5a475e6b1431f35537fc85e8e5983",
+   "size": 53510
+  },
+  {
+   "path": "ai-futures/korea-bill-ai-transition-fund-layoff-reporting/index.html",
+   "sha256": "23f045e258acbf103cb4ba6c10835e1bbcba45dd6bd0085d532fc9aa56801a16",
+   "size": 19095
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "a435303062bf1ef73eae60d06638fb6b3ec6945ecb50125c9bd18add1246585d",
+   "size": 48954
+  },
+  {
+   "path": "index.html",
+   "sha256": "d3a57c8ff51d2458aa11eb26ea605c3650ca071ba632597526025eeb289b84ce",
+   "size": 8423
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "f2660b9bd4d392f495d855ded65ff60d720fadd8c9490cd7b0b617f8f0acce72",
+   "size": 8224
+  },
+  {
+   "path": ".htaccess",
+   "sha256": "4ca49915c1e21732a975cfb7b4ddeebf97a6d0eff493cbecef547b3e297f64fb",
+   "size": 31962
+  }
+ ],
+ "chunks": [
+  "part-000.b64",
+  "part-001.b64"
+ ],
+ "tgz_sha256": "eadfd58647d297350308c04946805d59b7cf48f1d5670c3186ce872d5627eeb2",
+ "tgz_bytes": 381417
+}
