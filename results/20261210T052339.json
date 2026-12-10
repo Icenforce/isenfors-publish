@@ -1,0 +1,68 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261210T052339",
+ "run_id": "48471649469",
+ "started_utc": "2026-12-10T04:24:07Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "d5ba061092fe0c24f8b172c638dc11d48b9c3ccce082b79468b8eff5d7757dc0"
+  },
+  {
+   "path": "ai-futures/germany-cabinet-ai-automated-decisions-deemed-approval/bild-1-480.jpg",
+   "sha256": "e5efb5f445ab9e0beec4797a2446fb0a6b42f28ff5da7fe891daa7b9aff87109"
+  },
+  {
+   "path": "ai-futures/germany-cabinet-ai-automated-decisions-deemed-approval/bild-1-480.webp",
+   "sha256": "378f099afb7f190c1a8b3df94f87d7eab23ecc33644bbfb917ceb747b926825d"
+  },
+  {
+   "path": "ai-futures/germany-cabinet-ai-automated-decisions-deemed-approval/bild-1-800.jpg",
+   "sha256": "11a556c961c71579698f3b0036b8b1ce229e70299e9a6b2136e77d31aca8f450"
+  },
+  {
+   "path": "ai-futures/germany-cabinet-ai-automated-decisions-deemed-approval/bild-1-800.webp",
+   "sha256": "9361666be6fe358d3691f0bc5d4d72d8598b1b1a6d638b2f1d75dcd897387cf4"
+  },
+  {
+   "path": "ai-futures/germany-cabinet-ai-automated-decisions-deemed-approval/bild-1.jpg",
+   "sha256": "c88af82f0f6a7424f2ded596419080dbb9de6c40ab9c86bb8ceb7a19d325b07a"
+  },
+  {
+   "path": "ai-futures/germany-cabinet-ai-automated-decisions-deemed-approval/bild-1.webp",
+   "sha256": "1f029ba6193361057ac5e1c83b88d60e11803815c8e08756b773a519af14e5f0"
+  },
+  {
+   "path": "ai-futures/germany-cabinet-ai-automated-decisions-deemed-approval/index.html",
+   "sha256": "7e7ead70905f216230aa0f9ad2625bb99706db780aebb297b4ac914bc2071337"
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "1e61205e346c9e6504cb32a7150b35ac075b311d9b340c4181c75ea383ec7782"
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "a23b1b1ad607c3f6cac03fb1bbe8397a465eba9d09c9f52eb239c946c6535369"
+  },
+  {
+   "path": "index.html",
+   "sha256": "2f8d9d0fb4103ff57713798b0f3e74696d3545bef699547a8fd955ad37bb0133"
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "79c67211a1606e8c8b13e5043ad44a4b48589cb4df684433688cd896e7744c77"
+  },
+  {
+   "path": ".htaccess",
+   "sha256": "27904161f3b284b998eb77cfef5c7c11d01188169df448822c498ddf95ab6b0c"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "finished_utc": "2026-12-10T04:24:19Z"
+}
