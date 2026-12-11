@@ -1,0 +1,76 @@
+{
+ "id": "20261211T052109",
+ "files": [
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "532f9f924bf4ba4f9d9b244c5d8f3ec53ec1dc781227325ce3a984d28653db5f",
+   "size": 175205
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "4015abaa6873cd8d932286c5a8b3edff077575ef88f9a35064b4891a6131c66a",
+   "size": 43203
+  },
+  {
+   "path": "ai-futures/madrid-ai-law-suppliers-no-training-public-data/bild-1-480.jpg",
+   "sha256": "bbbaed45283be841b2900b7615555608bdd01a9150e27ba5b9948ea7a4ea9ae7",
+   "size": 23009
+  },
+  {
+   "path": "ai-futures/madrid-ai-law-suppliers-no-training-public-data/bild-1-480.webp",
+   "sha256": "142b6a43dd58788f05a2fbd56e4a2b8119d06e47d6d00c5def81cd664276fa3f",
+   "size": 11242
+  },
+  {
+   "path": "ai-futures/madrid-ai-law-suppliers-no-training-public-data/bild-1-800.jpg",
+   "sha256": "0c7dc2d39ae31efcf165442f378d87b0844c6a8655101f723083753caa00d6b1",
+   "size": 57591
+  },
+  {
+   "path": "ai-futures/madrid-ai-law-suppliers-no-training-public-data/bild-1-800.webp",
+   "sha256": "29af81b5d7d5bbc8848ba55587b0371e5e8874dfc7751d267c5f1fed1d94e600",
+   "size": 25244
+  },
+  {
+   "path": "ai-futures/madrid-ai-law-suppliers-no-training-public-data/bild-1.jpg",
+   "sha256": "c4bfd023db31b28d6fcc6f7ed8c797702d7d77f45e7c554132a7f752982aa1ed",
+   "size": 129721
+  },
+  {
+   "path": "ai-futures/madrid-ai-law-suppliers-no-training-public-data/bild-1.webp",
+   "sha256": "1a42d022ed05a0d4e3f4576695bd9f95af48368511cfbeb29bcdddb554f114bb",
+   "size": 52378
+  },
+  {
+   "path": "ai-futures/madrid-ai-law-suppliers-no-training-public-data/index.html",
+   "sha256": "1d0a882ca2f9a410f4007cd7fadb8099628d0866768161b5c50abcc53c9ecfda",
+   "size": 20868
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "5da57278e6439a8beb014a27719f47b4f34eb838f5502f59b8bdc4c4a464d989",
+   "size": 50911
+  },
+  {
+   "path": "index.html",
+   "sha256": "91889c74a34cfba1bf860e8a28b661947576c4c289972ca8be5b72ed370bdfe0",
+   "size": 8457
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "61976826240064da6cecf2b8d9659d0f2c89b60ef0bfb0fd627ad778df58e1d3",
+   "size": 8433
+  },
+  {
+   "path": ".htaccess",
+   "sha256": "2ab7a534c33f7ae876a7eebbac8c9234e703b4ef07300383ce4aca01cd476934",
+   "size": 32736
+  }
+ ],
+ "chunks": [
+  "part-000.b64",
+  "part-001.b64"
+ ],
+ "tgz_sha256": "489cbe7393de512cee89f28c48188da5e0a4ec7abb5249188c41a6206558fd73",
+ "tgz_bytes": 377928
+}
