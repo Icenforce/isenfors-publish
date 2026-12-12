@@ -1,0 +1,68 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261212T052245",
+ "run_id": "48930417970",
+ "started_utc": "2026-12-12T04:23:12Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "ae080d0ec63611b6e4f51521167685c95dec9dd0598228718d2b514cb8bddbca"
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "fbcb0575cede354a4d0a70bea850f00b4d8cc37a94bab8863e5882baab3ec0f1"
+  },
+  {
+   "path": "ai-futures/morocco-ai-bill-three-tiers-sovereign-platform/bild-1-480.jpg",
+   "sha256": "10127d32fa9f9bffbbddd430cb25499326a57a155b7fe1043aa646dcddabe4b6"
+  },
+  {
+   "path": "ai-futures/morocco-ai-bill-three-tiers-sovereign-platform/bild-1-480.webp",
+   "sha256": "51e5b87c51ae63f78971d777ca4545cb5156acd22af471eca193f4036a5b8692"
+  },
+  {
+   "path": "ai-futures/morocco-ai-bill-three-tiers-sovereign-platform/bild-1-800.jpg",
+   "sha256": "2f445379cce711c5312f7c4e38fba429614866a53d31ab0396a204b1dfc7b286"
+  },
+  {
+   "path": "ai-futures/morocco-ai-bill-three-tiers-sovereign-platform/bild-1-800.webp",
+   "sha256": "d207e73b625c3a3f59bfebd99d2a84075547966f2f5ada095102a700cee7fa75"
+  },
+  {
+   "path": "ai-futures/morocco-ai-bill-three-tiers-sovereign-platform/bild-1.jpg",
+   "sha256": "7a48ced51e7aa0980acecc95a0270711bf675378423d74bc430c54934855cc00"
+  },
+  {
+   "path": "ai-futures/morocco-ai-bill-three-tiers-sovereign-platform/bild-1.webp",
+   "sha256": "1a0f71efcdac3edf145357bd4f6973c53a9070d925c9807f2f8a0bb7f83f93ff"
+  },
+  {
+   "path": "ai-futures/morocco-ai-bill-three-tiers-sovereign-platform/index.html",
+   "sha256": "afca66718305c4f0d59fb55f77a5d11e507cae4ffe4488808ce4494696055086"
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "5a1420a86c278d5d83a4624f9e2d7521fccea4646c684d1d6ddb4b1246776c47"
+  },
+  {
+   "path": "index.html",
+   "sha256": "eb8c5c17f86cfcc38948a283cf42a5260dba487af3192ba789c68d56083564e5"
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "d46d13409e69742ea964006b37448ede49328a875f99576988821f9d56ea0dbe"
+  },
+  {
+   "path": ".htaccess",
+   "sha256": "0c81a23a1e8ae18ee651acf8c568d405100a69d9b1398c67775fbb26dcc22804"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "finished_utc": "2026-12-12T04:23:27Z"
+}
