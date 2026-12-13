@@ -1,0 +1,68 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261213T051815",
+ "run_id": "49065942220",
+ "started_utc": "2026-12-13T04:18:44Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "78656e353cd96b32ee395a193fbcbcd81e7beeff202fc4cc7b593fec3bf7be49"
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "7044a864db1d7bb92816bb75cc6b1f82193876dcd94ad13dfd6af71e2ba5e576"
+  },
+  {
+   "path": "ai-futures/japan-keidanren-ai-tax-income-stability-draft/bild-1-480.jpg",
+   "sha256": "677a77101fe44719beab2dec5c14006d7aa768c5f41da3afadf41a017e48eb12"
+  },
+  {
+   "path": "ai-futures/japan-keidanren-ai-tax-income-stability-draft/bild-1-480.webp",
+   "sha256": "4b6797f333b20281a96ec3e252a5b2b72e9d2630295136c73d8f98d953517eea"
+  },
+  {
+   "path": "ai-futures/japan-keidanren-ai-tax-income-stability-draft/bild-1-800.jpg",
+   "sha256": "8b1fbccc09c5ddf54dfbd3baa550b275e6f23ead4c15b84da2c6ec92b87d6c20"
+  },
+  {
+   "path": "ai-futures/japan-keidanren-ai-tax-income-stability-draft/bild-1-800.webp",
+   "sha256": "179b5b0b7b37c41926f2be03377ab38d1e051b976c894ab4c660edc439414324"
+  },
+  {
+   "path": "ai-futures/japan-keidanren-ai-tax-income-stability-draft/bild-1.jpg",
+   "sha256": "ee6e468a8b329e77c8fef1d615b2c09d80a9cc28f845579974957211be778abf"
+  },
+  {
+   "path": "ai-futures/japan-keidanren-ai-tax-income-stability-draft/bild-1.webp",
+   "sha256": "3a26e73485f7cc5a4b34836f9e2404d588929997e3baf51ef80b4b5464bf1c6d"
+  },
+  {
+   "path": "ai-futures/japan-keidanren-ai-tax-income-stability-draft/index.html",
+   "sha256": "f9b22100469229dd6b9f450b78417fac10801aee55a31b57649d6ce9217afa82"
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "991dce624dbd3b88dc70a6e92e7aef42059498c0a35306fdfd0bf467021a7dc5"
+  },
+  {
+   "path": "index.html",
+   "sha256": "b578d1fa9a93fe7a12898e34a129f1b963f3fb1a9dc01501b6b07c10560fe508"
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "c5f222839168786cd3e8b63e13a355db32de74cf6e0d61004ba245630be2c9a5"
+  },
+  {
+   "path": ".htaccess",
+   "sha256": "fd8091eddc56a1d3132b8e127e3ad2b6ade01778d81f4f4ab503574be1cb3a96"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "finished_utc": "2026-12-13T04:19:00Z"
+}
