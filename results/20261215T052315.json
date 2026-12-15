@@ -1,0 +1,68 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261215T052315",
+ "run_id": "49462673717",
+ "started_utc": "2026-12-15T04:23:46Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "6632c8a3b950aedc9c24f6511c2d728c87b76f4f864a305e64b89f7abcaaaf3a"
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "b7c12adf4d127ec2dcc30482025798cff33e33dfe0a8532a31583cdeedc54100"
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "0d60226020ed48eff84edcaca453e37c355e0ee3f828d64d305861d593109e14"
+  },
+  {
+   "path": "ai-futures/saudi-draft-ai-school-policy-consent-human-review/bild-1-480.jpg",
+   "sha256": "6f404d190032314652da656e3e8aeacbe03abd60ca6f07aed83d899d6cec0f8d"
+  },
+  {
+   "path": "ai-futures/saudi-draft-ai-school-policy-consent-human-review/bild-1-480.webp",
+   "sha256": "54080f5155b4282f9491cd86492be9b749d9abf29226db1278ba14fa728008c0"
+  },
+  {
+   "path": "ai-futures/saudi-draft-ai-school-policy-consent-human-review/bild-1-800.jpg",
+   "sha256": "88bf55b3fd36e13e53a0e8c0d5beb0f8b7f315fecbdc16f91777eb1cda328771"
+  },
+  {
+   "path": "ai-futures/saudi-draft-ai-school-policy-consent-human-review/bild-1-800.webp",
+   "sha256": "22c0ea76a787840175fecb43ffc0f7ec27656e496fc92beee1824ce18532b16e"
+  },
+  {
+   "path": "ai-futures/saudi-draft-ai-school-policy-consent-human-review/bild-1.jpg",
+   "sha256": "7b4d51102ad6743c767b5765824997f099e72fe3adcdeb5d0a15b02178c40305"
+  },
+  {
+   "path": "ai-futures/saudi-draft-ai-school-policy-consent-human-review/bild-1.webp",
+   "sha256": "ae0fa36d6a5b008d84c8a5bdcd78e30bd186f30bcc2d8a25591c7389c238494d"
+  },
+  {
+   "path": "ai-futures/saudi-draft-ai-school-policy-consent-human-review/index.html",
+   "sha256": "1f01198edc45d457774fc07e06cb6360c9000f6eaae58d8371b89cf155284f6c"
+  },
+  {
+   "path": "index.html",
+   "sha256": "1918fc59c83972e61eb21d0bb355520ac60dbd26207fd94851bbd8276db62ec0"
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "c0d6edb18e6bef9dc252fa0071188174c1bafd06337e83238e6288f9ddca4981"
+  },
+  {
+   "path": ".htaccess",
+   "sha256": "616be60bdeffbb094aba6f8f6f9fc99d38c4bd51a81c558c60c477c34eaae671"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "finished_utc": "2026-12-15T04:24:03Z"
+}
