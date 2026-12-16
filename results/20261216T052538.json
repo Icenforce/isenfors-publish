@@ -1,0 +1,68 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261216T052538",
+ "run_id": "49718169422",
+ "started_utc": "2026-12-16T04:25:58Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "29be56887fed8c862a4dd056bf62387138f5b7fb40e97c1ffb5f56e950f7602f"
+  },
+  {
+   "path": "ai-futures/france-iga-charter-ai-no-final-report-drafting/bild-1-480.jpg",
+   "sha256": "f335c0397ce6665f7e968b8bfa892580b7b2cd6097d15fbddd2ab0b8541cad1a"
+  },
+  {
+   "path": "ai-futures/france-iga-charter-ai-no-final-report-drafting/bild-1-480.webp",
+   "sha256": "d78a76de67e7bbed7d57379d245ea129c930f17f2dd976f5904b84efbc6887d5"
+  },
+  {
+   "path": "ai-futures/france-iga-charter-ai-no-final-report-drafting/bild-1-800.jpg",
+   "sha256": "97ef66e30516e7431eafd63c84e7899a7d2b94d1a152887dd3d7a8172456dcf7"
+  },
+  {
+   "path": "ai-futures/france-iga-charter-ai-no-final-report-drafting/bild-1-800.webp",
+   "sha256": "e996a24b140f23d75908b942e735eb39c9b11f9658a9721eb074c9eb760c519a"
+  },
+  {
+   "path": "ai-futures/france-iga-charter-ai-no-final-report-drafting/bild-1.jpg",
+   "sha256": "555f0b7767e24e2ac9f06a72c44636052ad50bbadfd500c9b32769e9dbdad8cf"
+  },
+  {
+   "path": "ai-futures/france-iga-charter-ai-no-final-report-drafting/bild-1.webp",
+   "sha256": "f7cb28e47f4569df7cbc47ae6e6cac34c8466c16d67d488ff19dfac63fc03ba1"
+  },
+  {
+   "path": "ai-futures/france-iga-charter-ai-no-final-report-drafting/index.html",
+   "sha256": "0c630b0297804692b6ddb1bdf44a2ef868fe0d89418b0eccf6b742263b26bbc9"
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "c970abb34876b3c2800728c96291f5a96e06d185b00b70d174b25b75552ed6d7"
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "e1259c19154efa86b86e81e273debdf8c7523084201337d498617f50e5458998"
+  },
+  {
+   "path": "index.html",
+   "sha256": "a29250118e039d0855572c1084e6cedc0705c7ca11500814bace9d799b4a762d"
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "59b4589712bb01d8c161433c537b58cb48f701bf4318d6f555df85eceb8af4a4"
+  },
+  {
+   "path": ".htaccess",
+   "sha256": "0457f557cf05d3087ef6fa5b8905a0c6d4ab2edac7a2c415952f52bf969087c5"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "finished_utc": "2026-12-16T04:26:19Z"
+}
