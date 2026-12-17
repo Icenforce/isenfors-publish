@@ -1,0 +1,15 @@
+{
+ "id": "20261217T215022",
+ "files": [
+  {
+   "path": "who-are-we/index.html",
+   "sha256": "ed2f224e1b8704b21606a607b7f2fb74cee0aa2ec81e27a8207ebab16432c2a1",
+   "size": 16079
+  }
+ ],
+ "chunks": [
+  "part-000.b64"
+ ],
+ "tgz_sha256": "33d1f347c9053d5390a013c6dac7aa3c9bd94a04e30758b666b4f580ed663ed2",
+ "tgz_bytes": 5757
+}
