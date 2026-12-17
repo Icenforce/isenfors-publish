@@ -1,0 +1,20 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261217T215022",
+ "run_id": "50154584907",
+ "started_utc": "2026-12-17T20:51:32Z",
+ "uploaded": [
+  {
+   "path": "who-are-we/index.html",
+   "sha256": "ed2f224e1b8704b21606a607b7f2fb74cee0aa2ec81e27a8207ebab16432c2a1"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "finished_utc": "2026-12-17T20:51:40Z"
+}
