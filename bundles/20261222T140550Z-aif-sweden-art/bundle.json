@@ -1,0 +1,40 @@
+{
+  "id": "20261222T140550Z-aif-sweden-art",
+  "mode": "aif-art-v1",
+  "art_slug": "sweden-ai-literacy-art-class-v2",
+  "files": [
+    {
+      "path": "ai-futures/sweden-ai-literacy-art-class-v2/bild-1.jpg",
+      "sha256": "48cc72dbbe6d52d92ede8023ff9dd4f234741bd395a17c79667b91c2deb3fb4c",
+      "size": 172138
+    },
+    {
+      "path": "ai-futures/sweden-ai-literacy-art-class-v2/index.html",
+      "sha256": "8723dbd10a8297fbdc4194ce0790b3563c6363a57ab788dd0502759303c4346a",
+      "size": 9463
+    }
+  ],
+  "chunks": [
+    "part-000.b64",
+    "part-001.b64",
+    "part-002.b64",
+    "part-003.b64",
+    "part-004.b64",
+    "part-005.b64",
+    "part-006.b64",
+    "part-007.b64",
+    "part-008.b64",
+    "part-009.b64",
+    "part-010.b64",
+    "part-011.b64"
+  ],
+  "tgz_sha256": "3985c259d0c329fea2cc58ddb4a736e96fde988421b886f1b340c54d3aa678ef",
+  "expected_before": {
+    "ai-futures/sweden-ai-literacy-art-class-v2/index.html": "dafaec0f8b5f81efba46bd506c1693d8c53132e7d8b491cfc21a8a80956c4460",
+    "ai-futures/sweden-ai-literacy-art-class-v2/bild-1.jpg": null
+  },
+  "recovery_anchor": {
+    "path": "ai-futures/france-iga-charter-ai-no-final-report-drafting/index.html",
+    "sha256": "0c630b0297804692b6ddb1bdf44a2ef868fe0d89418b0eccf6b742263b26bbc9"
+  }
+}

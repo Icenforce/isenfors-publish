@@ -28,8 +28,9 @@ if not CHECK:
       want = {f["path"]: f for f in meta["files"]}
       motun_mode = meta.get("mode") == MOTUN_MODE
       aif_mode = meta.get("mode") == "aif-scoped-v2"
+      art_mode = meta.get("mode") == "aif-art-v1"
       if motun_mode: validate_motun(meta, want)
-      elif aif_mode: pass # strict six-path preconditions checked before any write
+      elif aif_mode or art_mode: pass # strict path preconditions checked before any write
       elif meta.get("mode") is not None: finish(1, "unsupported bundle mode")
       elif meta.get("expected_before") is not None: finish(1, "guarded bundle requires its own supported mode")
       bad = [p for p in want if FORBIDDEN.search(p) and not motun_mode]
@@ -118,15 +119,25 @@ try:
         t.close(); finish(0)
     # Guarded AI Futures scope (six public paths only).
     expected = meta.get("expected_before")
-    if aif_mode:
+    if aif_mode or art_mode:
         if expected is None: finish(1, "missing scoped preconditions")
-        checked = {"index.html", "ai-futures/index.html", "ai-futures/rss.xml",
-                   "ai-futures/forecasts/index.html", "sitemap.xml"}
+        if art_mode:
+            slug = meta.get("art_slug")
+            if not isinstance(slug, str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
+                finish(1, "invalid art slug")
+            article_path = "ai-futures/" + slug + "/index.html"
+            art_path = "ai-futures/" + slug + "/bild-1.jpg"
+            if set(want) != {article_path, art_path}:
+                finish(1, "invalid art inventory")
+            checked = {article_path}
+        else:
+            checked = {"index.html", "ai-futures/index.html", "ai-futures/rss.xml",
+                       "ai-futures/forecasts/index.html", "sitemap.xml"}
         new = set(want) - checked
         if set(expected) != set(want) or len(new) != 1 or not checked.issubset(want):
             finish(1, "invalid scoped inventory")
         newpath = next(iter(new))
-        if not re.fullmatch(r"ai-futures/[a-z0-9]+(?:-[a-z0-9]+)*/index\.html", newpath):
+        if not art_mode and not re.fullmatch(r"ai-futures/[a-z0-9]+(?:-[a-z0-9]+)*/index\.html", newpath):
             finish(1, "invalid new post path")
         if expected[newpath] is not None or any(not isinstance(expected[p], str) or
                                                not re.fullmatch(r"[a-f0-9]{64}", expected[p]) for p in checked):
@@ -185,8 +196,9 @@ try:
         # extension in uniquely named disposable staging paths before touching
         # a canonical path; no fallback to destructive rename.
         def check_atomic():
-            a = stage["index.html"] + ".probe-a"
-            b = stage["index.html"] + ".probe-b"
+            probe_target = article_path if art_mode else "index.html"
+            a = stage[probe_target] + ".probe-a"
+            b = stage[probe_target] + ".probe-b"
             for p in (a, b):
                 if current(p) is not None: raise RuntimeError("atomic probe name collision")
             probes.extend((a, b))
@@ -222,7 +234,7 @@ try:
             if state(current(root + "/" + rel)) != expected[rel]:
                 raise RuntimeError("precondition changed: " + rel)
         # New post first; indexes only after the linked article is present.
-        order = [newpath, "ai-futures/forecasts/index.html", "ai-futures/rss.xml",
+        order = [newpath, article_path] if art_mode else [newpath, "ai-futures/forecasts/index.html", "ai-futures/rss.xml",
                  "sitemap.xml", "ai-futures/index.html", "index.html"]
         try:
             check_atomic()
