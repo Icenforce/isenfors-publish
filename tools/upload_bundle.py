@@ -3,7 +3,7 @@
 Usage: upload_bundle.py bundles/<id> results/<id>.json
 Creds come from env (GitHub Actions secrets). Never prints the password.
 Writes a result JSON in every case; exits non-zero on ANY problem (no silent PASS)."""
-import sys, os, io, re, json, time, base64, hashlib, tarfile, posixpath
+import sys, os, io, re, json, time, base64, hashlib, tarfile, posixpath, errno
 from motun_page_guard import MODE as MOTUN_MODE, validate as validate_motun, upload as upload_motun
 
 bdir, out = sys.argv[1], sys.argv[2]
@@ -27,7 +27,9 @@ if not CHECK:
       if hashlib.sha256(blob).hexdigest() != meta["tgz_sha256"]: finish(1, "bundle checksum mismatch")
       want = {f["path"]: f for f in meta["files"]}
       motun_mode = meta.get("mode") == MOTUN_MODE
+      aif_mode = meta.get("mode") == "aif-scoped-v2"
       if motun_mode: validate_motun(meta, want)
+      elif aif_mode: pass # strict six-path preconditions checked before any write
       elif meta.get("mode") is not None: finish(1, "unsupported bundle mode")
       elif meta.get("expected_before") is not None: finish(1, "guarded bundle requires its own supported mode")
       bad = [p for p in want if FORBIDDEN.search(p) and not motun_mode]
@@ -114,6 +116,180 @@ try:
             return ns
         upload_motun(s, root, meta, want, data, res, reconnect_motun)
         t.close(); finish(0)
+    # Guarded AI Futures scope (six public paths only).
+    expected = meta.get("expected_before")
+    if aif_mode:
+        if expected is None: finish(1, "missing scoped preconditions")
+        checked = {"index.html", "ai-futures/index.html", "ai-futures/rss.xml",
+                   "ai-futures/forecasts/index.html", "sitemap.xml"}
+        new = set(want) - checked
+        if set(expected) != set(want) or len(new) != 1 or not checked.issubset(want):
+            finish(1, "invalid scoped inventory")
+        newpath = next(iter(new))
+        if not re.fullmatch(r"ai-futures/[a-z0-9]+(?:-[a-z0-9]+)*/index\.html", newpath):
+            finish(1, "invalid new post path")
+        if expected[newpath] is not None or any(not isinstance(expected[p], str) or
+                                               not re.fullmatch(r"[a-f0-9]{64}", expected[p]) for p in checked):
+            finish(1, "invalid scoped preconditions")
+        def current(path):
+            try:
+                with s.open(path, "rb") as f: return f.read()
+            except IOError as err:
+                if err.errno == errno.ENOENT: return None
+                raise
+        def state(b): return hashlib.sha256(b).hexdigest() if b is not None else None
+        # A previous public article serves as an immutable root anchor on reconnect.
+        anchor = meta.get("recovery_anchor", {})
+        anchor_path, anchor_sha = anchor.get("path"), anchor.get("sha256")
+        if (not isinstance(anchor_path, str) or not re.fullmatch(r"ai-futures/[a-z0-9]+(?:-[a-z0-9]+)*/index\.html", anchor_path)
+                or anchor_path in want or not isinstance(anchor_sha, str)
+                or not re.fullmatch(r"[a-f0-9]{64}", anchor_sha)):
+            finish(1, "invalid recovery anchor")
+        if state(current(root + "/" + anchor_path)) != anchor_sha:
+            finish(1, "recovery anchor mismatch")
+        originals = {}
+        # Check the whole write set BEFORE making directories or staging anything.
+        for rel in sorted(want):
+            originals[rel] = current(root + "/" + rel)
+            if state(originals[rel]) != expected[rel]:
+                finish(1, "precondition mismatch: " + rel)
+        res["preconditions_verified"] = True
+        res["recovery_inventory"] = [{"path": p, "before": expected[p],
+                                      "after": want[p]["sha256"]} for p in sorted(want)]
+        # Reconnect only to the same pinned host and previously confirmed root.
+        # The unchanged old article's hash is an independent root check.
+        def reconnect():
+            global t, s
+            try: t.close()
+            except Exception: pass
+            nt = paramiko.Transport((host, 22)); nt.banner_timeout = 20
+            nt.start_client(timeout=20)
+            nk = nt.get_remote_server_key()
+            if not hashlib.sha256(nk.asbytes()).hexdigest().startswith(pin.lower()):
+                nt.close(); raise RuntimeError("reconnect host pin mismatch")
+            try:
+                nt.auth_password(user, pw)
+                ns = paramiko.SFTPClient.from_transport(nt)
+                with ns.open(root + "/" + anchor_path, "rb") as f:
+                    if state(f.read()) != anchor_sha: raise RuntimeError("reconnect anchor mismatch")
+            except Exception:
+                nt.close(); raise
+            t, s = nt, ns
+            res["reconnected"] = True
+
+        token = hashlib.sha256(meta["id"].encode()).hexdigest()[:16]
+        stage = {p: root + "/" + p + ".tmp-up-" + token for p in want}
+        made, staged, touched = set(), [], []
+        probes = []
+        # Never rely on remove+rename for existing files. Test the actual server
+        # extension in uniquely named disposable staging paths before touching
+        # a canonical path; no fallback to destructive rename.
+        def check_atomic():
+            a = stage["index.html"] + ".probe-a"
+            b = stage["index.html"] + ".probe-b"
+            for p in (a, b):
+                if current(p) is not None: raise RuntimeError("atomic probe name collision")
+            probes.extend((a, b))
+            s.putfo(io.BytesIO(b"new"), a)
+            s.putfo(io.BytesIO(b"old"), b)
+            try:
+                s.rename(a, b)
+            except IOError:
+                if current(a) != b"new" or current(b) != b"old":
+                    raise RuntimeError("no-clobber rename probe altered content")
+            else:
+                raise RuntimeError("no-clobber rename probe unexpectedly succeeded")
+            res["no_clobber_rename_verified"] = True
+            s.posix_rename(a, b)
+            if current(a) is not None or current(b) != b"new":
+                raise RuntimeError("atomic replace probe failed")
+            s.remove(b)
+            res["atomic_replace_verified"] = True
+
+        def mkdir(d):
+            if d in made or len(d) <= len(root): return
+            mkdir(posixpath.dirname(d))
+            try: s.stat(d)
+            except IOError as err:
+                if err.errno != errno.ENOENT: raise
+                s.mkdir(d)
+            made.add(d)
+        def remove_if_exists(p):
+            try: s.remove(p)
+            except IOError as err:
+                if err.errno != errno.ENOENT: raise
+        def recheck(rel):
+            if state(current(root + "/" + rel)) != expected[rel]:
+                raise RuntimeError("precondition changed: " + rel)
+        # New post first; indexes only after the linked article is present.
+        order = [newpath, "ai-futures/forecasts/index.html", "ai-futures/rss.xml",
+                 "sitemap.xml", "ai-futures/index.html", "index.html"]
+        try:
+            check_atomic()
+            # Staging and checks precede any public-path replacement.
+            for rel in order:
+                mkdir(posixpath.dirname(stage[rel]))
+                if current(stage[rel]) is not None:
+                    raise RuntimeError("temporary path already exists")
+                staged.append(rel)
+                s.putfo(io.BytesIO(data[rel]), stage[rel])
+                if state(current(stage[rel])) != want[rel]["sha256"]:
+                    raise RuntimeError("staging checksum mismatch")
+            for rel in order: recheck(rel)
+            for rel in order:
+                recheck(rel)
+                rem = root + "/" + rel
+                # Record the attempted path first: a request can succeed on the server
+                # even if the client loses its connection before receiving the reply.
+                touched.append(rel)
+                res["attempted"] = touched.copy()
+                if originals[rel] is not None:
+                    s.posix_rename(stage[rel], rem)
+                else:
+                    s.rename(stage[rel], rem)
+                if state(current(rem)) != want[rel]["sha256"]:
+                    raise RuntimeError("remote checksum mismatch")
+                res["uploaded"].append({"path": rel, "sha256": want[rel]["sha256"]})
+            t.close(); finish(0)
+        except SystemExit: raise
+        except Exception as err:
+            # Check whether the session survived; if disconnected, reconnect once.
+            # Refuse to restore any unknown external edit or a missing original.
+            conflicts = []
+            cleanup_failures = []
+            try: current(root + "/" + anchor_path)
+            except Exception:
+                try: reconnect()
+                except Exception:
+                    res["rollback_verified"] = False
+                    res["rollback_conflicts"] = touched.copy()
+                    res["cleanup_pending"] = True
+                    finish(1, "guarded upload failed; reconnection unavailable; restoration inventory recorded")
+            for rel in reversed(touched):
+                target = root + "/" + rel
+                try:
+                    cur = current(target); prev = originals[rel]
+                    if state(cur) == expected[rel]: continue
+                    if cur is None or state(cur) != want[rel]["sha256"]:
+                        conflicts.append(rel); continue
+                    if prev is None:
+                        if cur is not None: s.remove(target)
+                    else:
+                        rb = stage[rel] + ".rollback"
+                        if current(rb) is not None: conflicts.append(rel); continue
+                        s.putfo(io.BytesIO(prev), rb)
+                        if state(current(rb)) != expected[rel]: conflicts.append(rel); continue
+                        s.posix_rename(rb, target)
+                    if state(current(target)) != expected[rel]: conflicts.append(rel)
+                except Exception: conflicts.append(rel)
+            for path in [stage[rel] for rel in staged] + probes:
+                try: remove_if_exists(path)
+                except Exception: cleanup_failures.append(posixpath.basename(path))
+            res["cleanup_pending"] = bool(cleanup_failures)
+            res["rollback_verified"] = not conflicts
+            res["rollback_conflicts"] = conflicts
+            finish(1, "guarded upload failed; " + type(err).__name__ +
+                   ("; rollback incomplete" if conflicts else "; rollback verified"))
     order = sorted(want, key=lambda p: p == ".htaccess")          # .htaccess last
     made = set()
     def mkd(d):
