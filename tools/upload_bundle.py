@@ -4,6 +4,7 @@ Usage: upload_bundle.py bundles/<id> results/<id>.json
 Creds come from env (GitHub Actions secrets). Never prints the password.
 Writes a result JSON in every case; exits non-zero on ANY problem (no silent PASS)."""
 import sys, os, io, re, json, time, base64, hashlib, tarfile, posixpath
+from motun_page_guard import MODE as MOTUN_MODE, validate as validate_motun, upload as upload_motun
 
 bdir, out = sys.argv[1], sys.argv[2]
 res = {"status": "FAILED", "bundle": os.path.basename(bdir), "run_id": os.environ.get("GITHUB_RUN_ID"),
@@ -25,7 +26,11 @@ if not CHECK:
       blob = base64.b64decode("".join(open(os.path.join(bdir, c)).read() for c in meta["chunks"]))
       if hashlib.sha256(blob).hexdigest() != meta["tgz_sha256"]: finish(1, "bundle checksum mismatch")
       want = {f["path"]: f for f in meta["files"]}
-      bad = [p for p in want if FORBIDDEN.search(p)]
+      motun_mode = meta.get("mode") == MOTUN_MODE
+      if motun_mode: validate_motun(meta, want)
+      elif meta.get("mode") is not None: finish(1, "unsupported bundle mode")
+      elif meta.get("expected_before") is not None: finish(1, "guarded bundle requires its own supported mode")
+      bad = [p for p in want if FORBIDDEN.search(p) and not motun_mode]
       if bad: finish(1, "forbidden paths in bundle: %d" % len(bad))
       data = {}
       with tarfile.open(fileobj=io.BytesIO(blob), mode="r:gz") as tf:
@@ -89,6 +94,26 @@ try:
         root = found[0]; res["root_autodetected"] = True; print("site root auto-detected")
     res["root_confirmed"] = True; print("site root confirmed: index.html identical to live https://isenfors.se/")
     if CHECK: t.close(); finish(0)
+    if motun_mode:
+        def reconnect_motun():
+            global t, s
+            try: t.close()
+            except Exception: pass
+            nt = paramiko.Transport((host, 22)); nt.banner_timeout = 20
+            nt.start_client(timeout=20)
+            try:
+                if not hashlib.sha256(nt.get_remote_server_key().asbytes()).hexdigest().startswith(pin.lower()):
+                    raise RuntimeError("reconnect host pin mismatch")
+                nt.auth_password(user, pw)
+                ns = paramiko.SFTPClient.from_transport(nt)
+                if remote_sha(ns, root + "/index.html") != lsha:
+                    raise RuntimeError("reconnect root anchor mismatch")
+            except Exception:
+                nt.close(); raise
+            t, s = nt, ns
+            return ns
+        upload_motun(s, root, meta, want, data, res, reconnect_motun)
+        t.close(); finish(0)
     order = sorted(want, key=lambda p: p == ".htaccess")          # .htaccess last
     made = set()
     def mkd(d):
@@ -109,3 +134,4 @@ try:
 except SystemExit: raise
 except Exception as e: finish(1, "sftp error: %s" % type(e).__name__)
 finish(0)
+
