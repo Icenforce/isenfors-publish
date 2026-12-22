@@ -1,0 +1,83 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261222T135534Z-aif-sweden-v2",
+ "run_id": "51076424812",
+ "started_utc": "2026-12-22T14:01:25Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/sweden-ai-literacy-art-class-v2/index.html",
+   "sha256": "dafaec0f8b5f81efba46bd506c1693d8c53132e7d8b491cfc21a8a80956c4460"
+  },
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "ac056409cab40594ff09c05af56a157031bf31a18fc9f2438b6f63701a3181b3"
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "739d4fbc943912eb6ccc40fbb96db6ecffaa9b807118c2a70d4dd18e82e0b37a"
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "640f7e2c21604661d070c55bcd3bea201f99d5addde03d33aeed58fde73ca3d9"
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "89003b5a42c7a558c7c69fed51f4d206244e232b61dca2be2ad7c5d8ed7f64b7"
+  },
+  {
+   "path": "index.html",
+   "sha256": "e3da85aa6d124677771ed250d8071c92b7b2e12f1e4634ed7bc39617c9640d39"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "preconditions_verified": true,
+ "recovery_inventory": [
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "before": "29be56887fed8c862a4dd056bf62387138f5b7fb40e97c1ffb5f56e950f7602f",
+   "after": "ac056409cab40594ff09c05af56a157031bf31a18fc9f2438b6f63701a3181b3"
+  },
+  {
+   "path": "ai-futures/index.html",
+   "before": "c970abb34876b3c2800728c96291f5a96e06d185b00b70d174b25b75552ed6d7",
+   "after": "89003b5a42c7a558c7c69fed51f4d206244e232b61dca2be2ad7c5d8ed7f64b7"
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "before": "e1259c19154efa86b86e81e273debdf8c7523084201337d498617f50e5458998",
+   "after": "739d4fbc943912eb6ccc40fbb96db6ecffaa9b807118c2a70d4dd18e82e0b37a"
+  },
+  {
+   "path": "ai-futures/sweden-ai-literacy-art-class-v2/index.html",
+   "before": null,
+   "after": "dafaec0f8b5f81efba46bd506c1693d8c53132e7d8b491cfc21a8a80956c4460"
+  },
+  {
+   "path": "index.html",
+   "before": "a29250118e039d0855572c1084e6cedc0705c7ca11500814bace9d799b4a762d",
+   "after": "e3da85aa6d124677771ed250d8071c92b7b2e12f1e4634ed7bc39617c9640d39"
+  },
+  {
+   "path": "sitemap.xml",
+   "before": "59b4589712bb01d8c161433c537b58cb48f701bf4318d6f555df85eceb8af4a4",
+   "after": "640f7e2c21604661d070c55bcd3bea201f99d5addde03d33aeed58fde73ca3d9"
+  }
+ ],
+ "no_clobber_rename_verified": true,
+ "atomic_replace_verified": true,
+ "attempted": [
+  "ai-futures/sweden-ai-literacy-art-class-v2/index.html",
+  "ai-futures/forecasts/index.html",
+  "ai-futures/rss.xml",
+  "sitemap.xml",
+  "ai-futures/index.html",
+  "index.html"
+ ],
+ "finished_utc": "2026-12-22T14:02:09Z"
+}
