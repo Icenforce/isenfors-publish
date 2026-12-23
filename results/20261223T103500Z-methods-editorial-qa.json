@@ -1,0 +1,93 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261223T103500Z-methods-editorial-qa",
+ "run_id": "51310990349",
+ "started_utc": "2026-12-23T10:36:02Z",
+ "uploaded": [
+  {
+   "path": "methods/aaa-book-writing/index.html",
+   "sha256": "f4fbfe1eb9a849efa3d4e0254fec3bcbb2c7f72db2460c676d868958de11d6f6"
+  },
+  {
+   "path": "methods/aaa-editorial/index.html",
+   "sha256": "a275d5e713ed12565635eec86881bdc1d6bca1b792410190c554f09cf50251fc"
+  },
+  {
+   "path": "methods/aaa/index.html",
+   "sha256": "e8d968689da6c44764ff092e8f74bdd4fb8051985164c2414ea72b1471d65860"
+  },
+  {
+   "path": "methods/build-1/index.html",
+   "sha256": "0cc72317925b128f5fcd9e868046be65c870101a5820c7078c1cdd86a8beab13"
+  },
+  {
+   "path": "methods/lateral-osint/index.html",
+   "sha256": "f256730af6801ea2e7556d6e93164d3e5feb1fac9f0f46a418cbb72bc38169e1"
+  },
+  {
+   "path": "methods/pax/index.html",
+   "sha256": "ba6717ff3cd6cf2b7322b35521c7d19c3a9fc7771846e92cb8c33151c2fba1db"
+  },
+  {
+   "path": "methods/sight/index.html",
+   "sha256": "d30cc81349ba879e9b097cb0b868670db634077f3af0b51ff4b25bd5802068a0"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "preconditions_verified": true,
+ "recovery_inventory": [
+  {
+   "path": "methods/aaa-book-writing/index.html",
+   "before": "fb80b878f2ffb5aa8b396d6ad0f005a05eec1e2f52f66b5581c6e6a266a6b6ef",
+   "after": "f4fbfe1eb9a849efa3d4e0254fec3bcbb2c7f72db2460c676d868958de11d6f6"
+  },
+  {
+   "path": "methods/aaa-editorial/index.html",
+   "before": "d557ba3c3f8474bb438641c59dd63313893d962c9e3eb24de43dcc6b06f591a6",
+   "after": "a275d5e713ed12565635eec86881bdc1d6bca1b792410190c554f09cf50251fc"
+  },
+  {
+   "path": "methods/aaa/index.html",
+   "before": "71930b32ce5c6e02496db96bceb98501bec1d15206d8d6672c71ac7090a80f6c",
+   "after": "e8d968689da6c44764ff092e8f74bdd4fb8051985164c2414ea72b1471d65860"
+  },
+  {
+   "path": "methods/build-1/index.html",
+   "before": "ec84000932983e344dcb9b95ef3bcbb9a23f212a9307a87f759add7b1e059acd",
+   "after": "0cc72317925b128f5fcd9e868046be65c870101a5820c7078c1cdd86a8beab13"
+  },
+  {
+   "path": "methods/lateral-osint/index.html",
+   "before": "c1054da59d1b2737d9ccd6c8586fb140a43508a91cb11675c153ac02ad0d4087",
+   "after": "f256730af6801ea2e7556d6e93164d3e5feb1fac9f0f46a418cbb72bc38169e1"
+  },
+  {
+   "path": "methods/pax/index.html",
+   "before": "0d8f28978a77c238b6c8f39656dd674515757613059752a7a9046d00689d9f3b",
+   "after": "ba6717ff3cd6cf2b7322b35521c7d19c3a9fc7771846e92cb8c33151c2fba1db"
+  },
+  {
+   "path": "methods/sight/index.html",
+   "before": "9684c86e5a9fe13795a204e29a15aaab889d9bc5fe95a618265b9ae03f085c3f",
+   "after": "d30cc81349ba879e9b097cb0b868670db634077f3af0b51ff4b25bd5802068a0"
+  }
+ ],
+ "no_clobber_rename_verified": true,
+ "atomic_replace_verified": true,
+ "attempted": [
+  "methods/aaa-book-writing/index.html",
+  "methods/aaa-editorial/index.html",
+  "methods/aaa/index.html",
+  "methods/build-1/index.html",
+  "methods/lateral-osint/index.html",
+  "methods/pax/index.html",
+  "methods/sight/index.html"
+ ],
+ "finished_utc": "2026-12-23T10:36:42Z"
+}
