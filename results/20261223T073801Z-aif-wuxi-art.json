@@ -1,0 +1,43 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261223T073801Z-aif-wuxi-art",
+ "run_id": "51279975024",
+ "started_utc": "2026-12-23T07:50:38Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/wuxi-ai-first-customer-v2/bild-1.jpg",
+   "sha256": "349b5ae6b7622f3f4a2c7cab506dc569494a57650c7a2f65577e5ebbc3c03888"
+  },
+  {
+   "path": "ai-futures/wuxi-ai-first-customer-v2/index.html",
+   "sha256": "ff98eadf643f62d4ffc9095953bc763c3202df201d4fd0f2187b54bfa3a53e37"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "preconditions_verified": true,
+ "recovery_inventory": [
+  {
+   "path": "ai-futures/wuxi-ai-first-customer-v2/bild-1.jpg",
+   "before": null,
+   "after": "349b5ae6b7622f3f4a2c7cab506dc569494a57650c7a2f65577e5ebbc3c03888"
+  },
+  {
+   "path": "ai-futures/wuxi-ai-first-customer-v2/index.html",
+   "before": "8d5aab67d33740ac5b17a7e3b88b17923929f15193e9afb5dca1d242dc44e3dd",
+   "after": "ff98eadf643f62d4ffc9095953bc763c3202df201d4fd0f2187b54bfa3a53e37"
+  }
+ ],
+ "no_clobber_rename_verified": true,
+ "atomic_replace_verified": true,
+ "attempted": [
+  "ai-futures/wuxi-ai-first-customer-v2/bild-1.jpg",
+  "ai-futures/wuxi-ai-first-customer-v2/index.html"
+ ],
+ "finished_utc": "2026-12-23T07:51:03Z"
+}
