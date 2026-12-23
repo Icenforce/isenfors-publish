@@ -1,0 +1,59 @@
+{
+  "id": "20261223T103500Z-methods-editorial-qa",
+  "mode": "methods-review-v1",
+  "files": [
+    {
+      "path": "methods/aaa/index.html",
+      "size": 5608,
+      "sha256": "e8d968689da6c44764ff092e8f74bdd4fb8051985164c2414ea72b1471d65860"
+    },
+    {
+      "path": "methods/aaa-editorial/index.html",
+      "size": 6710,
+      "sha256": "a275d5e713ed12565635eec86881bdc1d6bca1b792410190c554f09cf50251fc"
+    },
+    {
+      "path": "methods/aaa-book-writing/index.html",
+      "size": 5564,
+      "sha256": "f4fbfe1eb9a849efa3d4e0254fec3bcbb2c7f72db2460c676d868958de11d6f6"
+    },
+    {
+      "path": "methods/pax/index.html",
+      "size": 6518,
+      "sha256": "ba6717ff3cd6cf2b7322b35521c7d19c3a9fc7771846e92cb8c33151c2fba1db"
+    },
+    {
+      "path": "methods/sight/index.html",
+      "size": 6990,
+      "sha256": "d30cc81349ba879e9b097cb0b868670db634077f3af0b51ff4b25bd5802068a0"
+    },
+    {
+      "path": "methods/build-1/index.html",
+      "size": 6024,
+      "sha256": "0cc72317925b128f5fcd9e868046be65c870101a5820c7078c1cdd86a8beab13"
+    },
+    {
+      "path": "methods/lateral-osint/index.html",
+      "size": 5996,
+      "sha256": "f256730af6801ea2e7556d6e93164d3e5feb1fac9f0f46a418cbb72bc38169e1"
+    }
+  ],
+  "chunks": [
+    "part-000.b64"
+  ],
+  "tgz_sha256": "0ba0bb3e49638701b8cb1211da989e68776a6170c09271235368cac124d6ac9e",
+  "tgz_bytes": 9649,
+  "expected_before": {
+    "methods/aaa/index.html": "71930b32ce5c6e02496db96bceb98501bec1d15206d8d6672c71ac7090a80f6c",
+    "methods/aaa-editorial/index.html": "d557ba3c3f8474bb438641c59dd63313893d962c9e3eb24de43dcc6b06f591a6",
+    "methods/aaa-book-writing/index.html": "fb80b878f2ffb5aa8b396d6ad0f005a05eec1e2f52f66b5581c6e6a266a6b6ef",
+    "methods/pax/index.html": "0d8f28978a77c238b6c8f39656dd674515757613059752a7a9046d00689d9f3b",
+    "methods/sight/index.html": "9684c86e5a9fe13795a204e29a15aaab889d9bc5fe95a618265b9ae03f085c3f",
+    "methods/build-1/index.html": "ec84000932983e344dcb9b95ef3bcbb9a23f212a9307a87f759add7b1e059acd",
+    "methods/lateral-osint/index.html": "c1054da59d1b2737d9ccd6c8586fb140a43508a91cb11675c153ac02ad0d4087"
+  },
+  "recovery_anchor": {
+    "path": "ai-futures/sweden-ai-literacy-art-class-v2/index.html",
+    "sha256": "8723dbd10a8297fbdc4194ce0790b3563c6363a57ab788dd0502759303c4346a"
+  }
+}
