@@ -1,0 +1,40 @@
+{
+  "id": "20261223T073801Z-aif-wuxi-art",
+  "mode": "aif-art-v1",
+  "art_slug": "wuxi-ai-first-customer-v2",
+  "files": [
+    {
+      "path": "ai-futures/wuxi-ai-first-customer-v2/bild-1.jpg",
+      "sha256": "349b5ae6b7622f3f4a2c7cab506dc569494a57650c7a2f65577e5ebbc3c03888",
+      "size": 152519
+    },
+    {
+      "path": "ai-futures/wuxi-ai-first-customer-v2/index.html",
+      "sha256": "ff98eadf643f62d4ffc9095953bc763c3202df201d4fd0f2187b54bfa3a53e37",
+      "size": 9636
+    }
+  ],
+  "chunks": [
+    "part-000.b64",
+    "part-001.b64",
+    "part-002.b64",
+    "part-003.b64",
+    "part-004.b64",
+    "part-005.b64",
+    "part-006.b64",
+    "part-007.b64",
+    "part-008.b64",
+    "part-009.b64",
+    "part-010.b64"
+  ],
+  "tgz_sha256": "eead6e1ec0a7acb72a858dea4707d7c68b13806058b217ef273d38a1a98fe8b1",
+  "tgz_bytes": 156482,
+  "expected_before": {
+    "ai-futures/wuxi-ai-first-customer-v2/index.html": "8d5aab67d33740ac5b17a7e3b88b17923929f15193e9afb5dca1d242dc44e3dd",
+    "ai-futures/wuxi-ai-first-customer-v2/bild-1.jpg": null
+  },
+  "recovery_anchor": {
+    "path": "ai-futures/sweden-ai-literacy-art-class-v2/index.html",
+    "sha256": "8723dbd10a8297fbdc4194ce0790b3563c6363a57ab788dd0502759303c4346a"
+  }
+}
