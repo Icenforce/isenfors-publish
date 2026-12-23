@@ -1,0 +1,57 @@
+{
+  "id": "20261223T073711Z-aif-wuxi-ai-first-customer-v2",
+  "mode": "aif-scoped-v2",
+  "files": [
+    {
+      "path": "ai-futures/forecasts/index.html",
+      "sha256": "e3237b9ed130b7fd0339ad0e2e514838485f3a6592a44a70ebb8f0d9977ea750",
+      "size": 187923
+    },
+    {
+      "path": "ai-futures/index.html",
+      "sha256": "d69726a7eba9b1a1f77d57306ed04cb90697e1c58e75bedc0f53c8013b6574b0",
+      "size": 47385
+    },
+    {
+      "path": "ai-futures/rss.xml",
+      "sha256": "ae055141ed1981a0c134f66e6da001be02ee37124e397ac15ffa0bed3aa915bd",
+      "size": 55963
+    },
+    {
+      "path": "ai-futures/wuxi-ai-first-customer-v2/index.html",
+      "sha256": "8d5aab67d33740ac5b17a7e3b88b17923929f15193e9afb5dca1d242dc44e3dd",
+      "size": 9032
+    },
+    {
+      "path": "index.html",
+      "sha256": "225663fd0c9c69186c4844bf764376519bea44e34df7600cb979b3ea7a0a5241",
+      "size": 8557
+    },
+    {
+      "path": "sitemap.xml",
+      "sha256": "0d163ecf992bc87226ccb4524562e3b76110b3bb21ef8d6400802c13696c3adc",
+      "size": 9284
+    }
+  ],
+  "chunks": [
+    "part-000.b64",
+    "part-001.b64",
+    "part-002.b64",
+    "part-003.b64",
+    "part-004.b64"
+  ],
+  "tgz_sha256": "b5e831c75c1aa745d6d5ca8cdd63936e2e858f7e5243d15450b694a4245e4a5a",
+  "tgz_bytes": 74676,
+  "expected_before": {
+    "index.html": "e3da85aa6d124677771ed250d8071c92b7b2e12f1e4634ed7bc39617c9640d39",
+    "ai-futures/index.html": "89003b5a42c7a558c7c69fed51f4d206244e232b61dca2be2ad7c5d8ed7f64b7",
+    "ai-futures/rss.xml": "739d4fbc943912eb6ccc40fbb96db6ecffaa9b807118c2a70d4dd18e82e0b37a",
+    "ai-futures/forecasts/index.html": "ac056409cab40594ff09c05af56a157031bf31a18fc9f2438b6f63701a3181b3",
+    "sitemap.xml": "640f7e2c21604661d070c55bcd3bea201f99d5addde03d33aeed58fde73ca3d9",
+    "ai-futures/wuxi-ai-first-customer-v2/index.html": null
+  },
+  "recovery_anchor": {
+    "path": "ai-futures/sweden-ai-literacy-art-class-v2/index.html",
+    "sha256": "8723dbd10a8297fbdc4194ce0790b3563c6363a57ab788dd0502759303c4346a"
+  }
+}
