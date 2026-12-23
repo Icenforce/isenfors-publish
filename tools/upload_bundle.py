@@ -29,8 +29,9 @@ if not CHECK:
       motun_mode = meta.get("mode") == MOTUN_MODE
       aif_mode = meta.get("mode") == "aif-scoped-v2"
       art_mode = meta.get("mode") == "aif-art-v1"
+      method_mode = meta.get("mode") == "methods-docs-v1"
       if motun_mode: validate_motun(meta, want)
-      elif aif_mode or art_mode: pass # strict path preconditions checked before any write
+      elif aif_mode or art_mode or method_mode: pass # strict path preconditions checked before any write
       elif meta.get("mode") is not None: finish(1, "unsupported bundle mode")
       elif meta.get("expected_before") is not None: finish(1, "guarded bundle requires its own supported mode")
       bad = [p for p in want if FORBIDDEN.search(p) and not motun_mode]
@@ -119,7 +120,7 @@ try:
         t.close(); finish(0)
     # Guarded AI Futures scope (six public paths only).
     expected = meta.get("expected_before")
-    if aif_mode or art_mode:
+    if aif_mode or art_mode or method_mode:
         if expected is None: finish(1, "missing scoped preconditions")
         if art_mode:
             slug = meta.get("art_slug")
@@ -130,16 +131,21 @@ try:
             if set(want) != {article_path, art_path}:
                 finish(1, "invalid art inventory")
             checked = {article_path}
+        elif method_mode:
+            checked = {"methods/index.html", "sitemap.xml"}
+            method_new = {"methods/aaa/index.html", "methods/aaa-editorial/index.html", "methods/aaa-book-writing/index.html", "methods/pax/index.html", "methods/sight/index.html", "methods/build-1/index.html", "methods/lateral-osint/index.html"}
+            if set(want) != checked | method_new:
+                finish(1, "invalid methods inventory")
         else:
             checked = {"index.html", "ai-futures/index.html", "ai-futures/rss.xml",
                        "ai-futures/forecasts/index.html", "sitemap.xml"}
         new = set(want) - checked
-        if set(expected) != set(want) or len(new) != 1 or not checked.issubset(want):
+        if set(expected) != set(want) or len(new) != (7 if method_mode else 1) or not checked.issubset(want):
             finish(1, "invalid scoped inventory")
         newpath = next(iter(new))
-        if not art_mode and not re.fullmatch(r"ai-futures/[a-z0-9]+(?:-[a-z0-9]+)*/index\.html", newpath):
+        if not art_mode and not method_mode and not re.fullmatch(r"ai-futures/[a-z0-9]+(?:-[a-z0-9]+)*/index\.html", newpath):
             finish(1, "invalid new post path")
-        if expected[newpath] is not None or any(not isinstance(expected[p], str) or
+        if any(expected[p] is not None for p in new) or any(not isinstance(expected[p], str) or
                                                not re.fullmatch(r"[a-f0-9]{64}", expected[p]) for p in checked):
             finish(1, "invalid scoped preconditions")
         def current(path):
@@ -196,7 +202,7 @@ try:
         # extension in uniquely named disposable staging paths before touching
         # a canonical path; no fallback to destructive rename.
         def check_atomic():
-            probe_target = article_path if art_mode else "index.html"
+            probe_target = article_path if art_mode else ("methods/index.html" if method_mode else "index.html")
             a = stage[probe_target] + ".probe-a"
             b = stage[probe_target] + ".probe-b"
             for p in (a, b):
@@ -236,6 +242,7 @@ try:
         # New post first; indexes only after the linked article is present.
         order = [newpath, article_path] if art_mode else [newpath, "ai-futures/forecasts/index.html", "ai-futures/rss.xml",
                  "sitemap.xml", "ai-futures/index.html", "index.html"]
+        if method_mode: order = ["methods/sight/index.html", "methods/aaa/index.html", "methods/aaa-editorial/index.html", "methods/aaa-book-writing/index.html", "methods/pax/index.html", "methods/lateral-osint/index.html", "methods/build-1/index.html", "sitemap.xml", "methods/index.html"]
         try:
             check_atomic()
             # Staging and checks precede any public-path replacement.

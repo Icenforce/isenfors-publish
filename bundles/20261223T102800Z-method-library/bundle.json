@@ -1,0 +1,71 @@
+{
+  "id": "20261223T102800Z-method-library",
+  "mode": "methods-docs-v1",
+  "files": [
+    {
+      "path": "methods/aaa/index.html",
+      "size": 5483,
+      "sha256": "71930b32ce5c6e02496db96bceb98501bec1d15206d8d6672c71ac7090a80f6c"
+    },
+    {
+      "path": "methods/aaa-editorial/index.html",
+      "size": 6328,
+      "sha256": "d557ba3c3f8474bb438641c59dd63313893d962c9e3eb24de43dcc6b06f591a6"
+    },
+    {
+      "path": "methods/aaa-book-writing/index.html",
+      "size": 5336,
+      "sha256": "fb80b878f2ffb5aa8b396d6ad0f005a05eec1e2f52f66b5581c6e6a266a6b6ef"
+    },
+    {
+      "path": "methods/pax/index.html",
+      "size": 6423,
+      "sha256": "0d8f28978a77c238b6c8f39656dd674515757613059752a7a9046d00689d9f3b"
+    },
+    {
+      "path": "methods/sight/index.html",
+      "size": 6893,
+      "sha256": "9684c86e5a9fe13795a204e29a15aaab889d9bc5fe95a618265b9ae03f085c3f"
+    },
+    {
+      "path": "methods/build-1/index.html",
+      "size": 5881,
+      "sha256": "ec84000932983e344dcb9b95ef3bcbb9a23f212a9307a87f759add7b1e059acd"
+    },
+    {
+      "path": "methods/lateral-osint/index.html",
+      "size": 5892,
+      "sha256": "c1054da59d1b2737d9ccd6c8586fb140a43508a91cb11675c153ac02ad0d4087"
+    },
+    {
+      "path": "methods/index.html",
+      "size": 5849,
+      "sha256": "17ba17a735401ec01c0e25907cfa13e0d2e7b7b561d09275af320554a3840241"
+    },
+    {
+      "path": "sitemap.xml",
+      "size": 9701,
+      "sha256": "778debe09d5bf3a8a3b4cb8fbb80951c7f595503a097ef7171c34bb566b3e31a"
+    }
+  ],
+  "chunks": [
+    "part-000.b64"
+  ],
+  "tgz_sha256": "e78db10470817a180c2b1d67da980c10e05410f180713d21858191d11bacb997",
+  "tgz_bytes": 12774,
+  "expected_before": {
+    "methods/aaa/index.html": null,
+    "methods/aaa-editorial/index.html": null,
+    "methods/aaa-book-writing/index.html": null,
+    "methods/pax/index.html": null,
+    "methods/sight/index.html": null,
+    "methods/build-1/index.html": null,
+    "methods/lateral-osint/index.html": null,
+    "methods/index.html": "84eb97981c65d659614a18e0aa5685cd6d60917853329444d6561d9a62d28abd",
+    "sitemap.xml": "0d163ecf992bc87226ccb4524562e3b76110b3bb21ef8d6400802c13696c3adc"
+  },
+  "recovery_anchor": {
+    "path": "ai-futures/sweden-ai-literacy-art-class-v2/index.html",
+    "sha256": "8723dbd10a8297fbdc4194ce0790b3563c6363a57ab788dd0502759303c4346a"
+  }
+}
