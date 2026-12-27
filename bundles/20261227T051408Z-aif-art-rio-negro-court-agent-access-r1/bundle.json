@@ -1,0 +1,50 @@
+{
+  "id": "20261227T051408Z-aif-art-rio-negro-court-agent-access-r1",
+  "mode": "aif-art-v1",
+  "art_slug": "rio-negro-court-agent-access-r1",
+  "files": [
+    {
+      "path": "ai-futures/rio-negro-court-agent-access-r1/index.html",
+      "sha256": "f914a5000f0b1134949e3248cc86b45b80727088f54c3e2ba39e2349ebddddfe",
+      "size": 10661
+    },
+    {
+      "path": "ai-futures/rio-negro-court-agent-access-r1/bild-1.jpg",
+      "sha256": "58909a14fb7e3af763158fea5845915e6f0d9ee02a10666fb3ae174e6e18db93",
+      "size": 301446
+    }
+  ],
+  "chunks": [
+    "part-000.b64",
+    "part-001.b64",
+    "part-002.b64",
+    "part-003.b64",
+    "part-004.b64",
+    "part-005.b64",
+    "part-006.b64",
+    "part-007.b64",
+    "part-008.b64",
+    "part-009.b64",
+    "part-010.b64",
+    "part-011.b64",
+    "part-012.b64",
+    "part-013.b64",
+    "part-014.b64",
+    "part-015.b64",
+    "part-016.b64",
+    "part-017.b64",
+    "part-018.b64",
+    "part-019.b64",
+    "part-020.b64"
+  ],
+  "tgz_sha256": "7d3c972c0a594a181f426a79ab6e881d8cef5e30c8791867cf6c706b5cc228ac",
+  "tgz_bytes": 306545,
+  "expected_before": {
+    "ai-futures/rio-negro-court-agent-access-r1/index.html": "b1bc5d12ea574f9b52f3407bdd85b1dbfa51e39abedb306c8cb9af27007e8d31",
+    "ai-futures/rio-negro-court-agent-access-r1/bild-1.jpg": null
+  },
+  "recovery_anchor": {
+    "path": "ai-futures/wuxi-ai-first-customer-v2/index.html",
+    "sha256": "ff98eadf643f62d4ffc9095953bc763c3202df201d4fd0f2187b54bfa3a53e37"
+  }
+}
