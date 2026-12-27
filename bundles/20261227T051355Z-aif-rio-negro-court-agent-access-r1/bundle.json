@@ -1,0 +1,58 @@
+{
+  "id": "20261227T051355Z-aif-rio-negro-court-agent-access-r1",
+  "mode": "aif-scoped-v2",
+  "files": [
+    {
+      "path": "ai-futures/forecasts/index.html",
+      "sha256": "281cb74b962d1fc52cbf56a1d21198a3b75e72a00b367e73d93da2c218c7862a",
+      "size": 190516
+    },
+    {
+      "path": "ai-futures/index.html",
+      "sha256": "aa2c4efc3977d1184ced04849bca865489e5b285b6a3c15aadf5b0d0007a6803",
+      "size": 47834
+    },
+    {
+      "path": "ai-futures/rio-negro-court-agent-access-r1/index.html",
+      "sha256": "b1bc5d12ea574f9b52f3407bdd85b1dbfa51e39abedb306c8cb9af27007e8d31",
+      "size": 10101
+    },
+    {
+      "path": "ai-futures/rss.xml",
+      "sha256": "67aa087d0ce590195672c660bb644efd3d24ed3defdc38d33bcf99c8d2cdc514",
+      "size": 56554
+    },
+    {
+      "path": "index.html",
+      "sha256": "216939f04df0a1be29ab07d084c17ba5fc3c981e14075cf53fb29861388c36fd",
+      "size": 8535
+    },
+    {
+      "path": "sitemap.xml",
+      "sha256": "ee2c60c247df002404d09f335cc229d29930ea9347583018621ad92631d74525",
+      "size": 9786
+    }
+  ],
+  "chunks": [
+    "part-000.b64",
+    "part-001.b64",
+    "part-002.b64",
+    "part-003.b64",
+    "part-004.b64",
+    "part-005.b64"
+  ],
+  "tgz_sha256": "99d20c6469b6d95a73aec6b95719608d50480ca6f9c5ab7d898358df33839581",
+  "tgz_bytes": 76547,
+  "expected_before": {
+    "index.html": "225663fd0c9c69186c4844bf764376519bea44e34df7600cb979b3ea7a0a5241",
+    "ai-futures/index.html": "d69726a7eba9b1a1f77d57306ed04cb90697e1c58e75bedc0f53c8013b6574b0",
+    "ai-futures/rss.xml": "ae055141ed1981a0c134f66e6da001be02ee37124e397ac15ffa0bed3aa915bd",
+    "ai-futures/forecasts/index.html": "e3237b9ed130b7fd0339ad0e2e514838485f3a6592a44a70ebb8f0d9977ea750",
+    "sitemap.xml": "778debe09d5bf3a8a3b4cb8fbb80951c7f595503a097ef7171c34bb566b3e31a",
+    "ai-futures/rio-negro-court-agent-access-r1/index.html": null
+  },
+  "recovery_anchor": {
+    "path": "ai-futures/wuxi-ai-first-customer-v2/index.html",
+    "sha256": "ff98eadf643f62d4ffc9095953bc763c3202df201d4fd0f2187b54bfa3a53e37"
+  }
+}
