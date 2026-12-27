@@ -1,0 +1,43 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261227T051408Z-aif-art-rio-negro-court-agent-access-r1",
+ "run_id": "52061816537",
+ "started_utc": "2026-12-27T05:18:19Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/rio-negro-court-agent-access-r1/bild-1.jpg",
+   "sha256": "58909a14fb7e3af763158fea5845915e6f0d9ee02a10666fb3ae174e6e18db93"
+  },
+  {
+   "path": "ai-futures/rio-negro-court-agent-access-r1/index.html",
+   "sha256": "f914a5000f0b1134949e3248cc86b45b80727088f54c3e2ba39e2349ebddddfe"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "preconditions_verified": true,
+ "recovery_inventory": [
+  {
+   "path": "ai-futures/rio-negro-court-agent-access-r1/bild-1.jpg",
+   "before": null,
+   "after": "58909a14fb7e3af763158fea5845915e6f0d9ee02a10666fb3ae174e6e18db93"
+  },
+  {
+   "path": "ai-futures/rio-negro-court-agent-access-r1/index.html",
+   "before": "b1bc5d12ea574f9b52f3407bdd85b1dbfa51e39abedb306c8cb9af27007e8d31",
+   "after": "f914a5000f0b1134949e3248cc86b45b80727088f54c3e2ba39e2349ebddddfe"
+  }
+ ],
+ "no_clobber_rename_verified": true,
+ "atomic_replace_verified": true,
+ "attempted": [
+  "ai-futures/rio-negro-court-agent-access-r1/bild-1.jpg",
+  "ai-futures/rio-negro-court-agent-access-r1/index.html"
+ ],
+ "finished_utc": "2026-12-27T05:18:37Z"
+}
