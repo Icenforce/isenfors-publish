@@ -1,0 +1,44 @@
+{
+  "id": "20261229T051717Z-aif-art-aragon-ai-scribe-documentation-time-r1",
+  "mode": "aif-art-v1",
+  "art_slug": "aragon-ai-scribe-documentation-time-r1",
+  "files": [
+    {
+      "path": "ai-futures/aragon-ai-scribe-documentation-time-r1/index.html",
+      "sha256": "b485520d935e5f9302ccc875ea336c5223bf5cc46a30685a36643e215327c38a",
+      "size": 10746
+    },
+    {
+      "path": "ai-futures/aragon-ai-scribe-documentation-time-r1/bild-1.jpg",
+      "sha256": "5cfced01634f63c369cc43afaba0fc8fbf6e65cda32a28d0cbb015b2ee88d155",
+      "size": 205684
+    }
+  ],
+  "chunks": [
+    "part-000.b64",
+    "part-001.b64",
+    "part-002.b64",
+    "part-003.b64",
+    "part-004.b64",
+    "part-005.b64",
+    "part-006.b64",
+    "part-007.b64",
+    "part-008.b64",
+    "part-009.b64",
+    "part-010.b64",
+    "part-011.b64",
+    "part-012.b64",
+    "part-013.b64",
+    "part-014.b64"
+  ],
+  "tgz_sha256": "8158ccaa59bd618525e4037421ebbc14bbc6c56481f5307de6859537e2d84087",
+  "tgz_bytes": 210918,
+  "expected_before": {
+    "ai-futures/aragon-ai-scribe-documentation-time-r1/index.html": "ccdc5415ee1a27b1512c589bb3599ab4338254d6a190c6055635a065efcf8a52",
+    "ai-futures/aragon-ai-scribe-documentation-time-r1/bild-1.jpg": null
+  },
+  "recovery_anchor": {
+    "path": "ai-futures/rio-negro-court-agent-access-r1/index.html",
+    "sha256": "f914a5000f0b1134949e3248cc86b45b80727088f54c3e2ba39e2349ebddddfe"
+  }
+}
