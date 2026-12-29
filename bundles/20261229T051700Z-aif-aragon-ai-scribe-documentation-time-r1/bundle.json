@@ -1,0 +1,58 @@
+{
+  "id": "20261229T051700Z-aif-aragon-ai-scribe-documentation-time-r1",
+  "mode": "aif-scoped-v2",
+  "files": [
+    {
+      "path": "ai-futures/aragon-ai-scribe-documentation-time-r1/index.html",
+      "sha256": "ccdc5415ee1a27b1512c589bb3599ab4338254d6a190c6055635a065efcf8a52",
+      "size": 10173
+    },
+    {
+      "path": "ai-futures/forecasts/index.html",
+      "sha256": "e9d47ed90e27b0c8e95a5a03091433902a2d7fc414cca38676d0ff8a87372d23",
+      "size": 193145
+    },
+    {
+      "path": "ai-futures/index.html",
+      "sha256": "d32e8e17bc75bd01cdfdba428ae9e7a82d15e1b26fdaebe50b288b8118fb6cb3",
+      "size": 48205
+    },
+    {
+      "path": "ai-futures/rss.xml",
+      "sha256": "3bdab20fd4ea4c3bf1973b513777d6c4c08cac8edec5d6b272dde59b5345723d",
+      "size": 57080
+    },
+    {
+      "path": "index.html",
+      "sha256": "4669769dc90ae2d6280f046963dfe5d5c9eed57251b39c78ff8d2a009a205899",
+      "size": 8474
+    },
+    {
+      "path": "sitemap.xml",
+      "sha256": "5f99e3ba1ea2cf31650168bb4a08046883096558ba3fedd15eb45b2a9d3e6ca2",
+      "size": 9878
+    }
+  ],
+  "chunks": [
+    "part-000.b64",
+    "part-001.b64",
+    "part-002.b64",
+    "part-003.b64",
+    "part-004.b64",
+    "part-005.b64"
+  ],
+  "tgz_sha256": "3e980861db34206a5c78724327afff59553aa545271dec26f655a0fab6dd4d7a",
+  "tgz_bytes": 77258,
+  "expected_before": {
+    "index.html": "216939f04df0a1be29ab07d084c17ba5fc3c981e14075cf53fb29861388c36fd",
+    "ai-futures/index.html": "aa2c4efc3977d1184ced04849bca865489e5b285b6a3c15aadf5b0d0007a6803",
+    "ai-futures/rss.xml": "67aa087d0ce590195672c660bb644efd3d24ed3defdc38d33bcf99c8d2cdc514",
+    "ai-futures/forecasts/index.html": "281cb74b962d1fc52cbf56a1d21198a3b75e72a00b367e73d93da2c218c7862a",
+    "sitemap.xml": "ee2c60c247df002404d09f335cc229d29930ea9347583018621ad92631d74525",
+    "ai-futures/aragon-ai-scribe-documentation-time-r1/index.html": null
+  },
+  "recovery_anchor": {
+    "path": "ai-futures/rio-negro-court-agent-access-r1/index.html",
+    "sha256": "f914a5000f0b1134949e3248cc86b45b80727088f54c3e2ba39e2349ebddddfe"
+  }
+}
