@@ -1,0 +1,83 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261229T051700Z-aif-aragon-ai-scribe-documentation-time-r1",
+ "run_id": "52455422460",
+ "started_utc": "2026-12-29T05:19:07Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/aragon-ai-scribe-documentation-time-r1/index.html",
+   "sha256": "ccdc5415ee1a27b1512c589bb3599ab4338254d6a190c6055635a065efcf8a52"
+  },
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "e9d47ed90e27b0c8e95a5a03091433902a2d7fc414cca38676d0ff8a87372d23"
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "3bdab20fd4ea4c3bf1973b513777d6c4c08cac8edec5d6b272dde59b5345723d"
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "5f99e3ba1ea2cf31650168bb4a08046883096558ba3fedd15eb45b2a9d3e6ca2"
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "d32e8e17bc75bd01cdfdba428ae9e7a82d15e1b26fdaebe50b288b8118fb6cb3"
+  },
+  {
+   "path": "index.html",
+   "sha256": "4669769dc90ae2d6280f046963dfe5d5c9eed57251b39c78ff8d2a009a205899"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "preconditions_verified": true,
+ "recovery_inventory": [
+  {
+   "path": "ai-futures/aragon-ai-scribe-documentation-time-r1/index.html",
+   "before": null,
+   "after": "ccdc5415ee1a27b1512c589bb3599ab4338254d6a190c6055635a065efcf8a52"
+  },
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "before": "281cb74b962d1fc52cbf56a1d21198a3b75e72a00b367e73d93da2c218c7862a",
+   "after": "e9d47ed90e27b0c8e95a5a03091433902a2d7fc414cca38676d0ff8a87372d23"
+  },
+  {
+   "path": "ai-futures/index.html",
+   "before": "aa2c4efc3977d1184ced04849bca865489e5b285b6a3c15aadf5b0d0007a6803",
+   "after": "d32e8e17bc75bd01cdfdba428ae9e7a82d15e1b26fdaebe50b288b8118fb6cb3"
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "before": "67aa087d0ce590195672c660bb644efd3d24ed3defdc38d33bcf99c8d2cdc514",
+   "after": "3bdab20fd4ea4c3bf1973b513777d6c4c08cac8edec5d6b272dde59b5345723d"
+  },
+  {
+   "path": "index.html",
+   "before": "216939f04df0a1be29ab07d084c17ba5fc3c981e14075cf53fb29861388c36fd",
+   "after": "4669769dc90ae2d6280f046963dfe5d5c9eed57251b39c78ff8d2a009a205899"
+  },
+  {
+   "path": "sitemap.xml",
+   "before": "ee2c60c247df002404d09f335cc229d29930ea9347583018621ad92631d74525",
+   "after": "5f99e3ba1ea2cf31650168bb4a08046883096558ba3fedd15eb45b2a9d3e6ca2"
+  }
+ ],
+ "no_clobber_rename_verified": true,
+ "atomic_replace_verified": true,
+ "attempted": [
+  "ai-futures/aragon-ai-scribe-documentation-time-r1/index.html",
+  "ai-futures/forecasts/index.html",
+  "ai-futures/rss.xml",
+  "sitemap.xml",
+  "ai-futures/index.html",
+  "index.html"
+ ],
+ "finished_utc": "2026-12-29T05:20:25Z"
+}
