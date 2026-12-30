@@ -1,0 +1,83 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261230T051229Z-aif-gansu-ai-bid-collusion-screening-r1",
+ "run_id": "52685072134",
+ "started_utc": "2026-12-30T05:14:15Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/gansu-ai-bid-collusion-screening-r1/index.html",
+   "sha256": "1aa330f5f483f57779961c5e68742c793b9c1011a216279b889b3e11e2da53e8"
+  },
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "09ee73d79ec58ab714409222501d006ac8700d1900f380b7f8b34a678bd1fbf4"
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "2dd695b9aee49650c91b6c832c33f0fe04c4925fdb1e8d70f5bf190bf601d936"
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "814e7c623de16665ccd1080e383ac06bf862042db278e9ee887e45fd56ffa7d9"
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "6de430db0452da4ba7b35112137b1659ffee6006b23900a2bf456758dde4c363"
+  },
+  {
+   "path": "index.html",
+   "sha256": "460c8cfe456db693e0bf5086f35cde6673a49152de250972054c706dc8c8b078"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "preconditions_verified": true,
+ "recovery_inventory": [
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "before": "e9d47ed90e27b0c8e95a5a03091433902a2d7fc414cca38676d0ff8a87372d23",
+   "after": "09ee73d79ec58ab714409222501d006ac8700d1900f380b7f8b34a678bd1fbf4"
+  },
+  {
+   "path": "ai-futures/gansu-ai-bid-collusion-screening-r1/index.html",
+   "before": null,
+   "after": "1aa330f5f483f57779961c5e68742c793b9c1011a216279b889b3e11e2da53e8"
+  },
+  {
+   "path": "ai-futures/index.html",
+   "before": "d32e8e17bc75bd01cdfdba428ae9e7a82d15e1b26fdaebe50b288b8118fb6cb3",
+   "after": "6de430db0452da4ba7b35112137b1659ffee6006b23900a2bf456758dde4c363"
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "before": "3bdab20fd4ea4c3bf1973b513777d6c4c08cac8edec5d6b272dde59b5345723d",
+   "after": "2dd695b9aee49650c91b6c832c33f0fe04c4925fdb1e8d70f5bf190bf601d936"
+  },
+  {
+   "path": "index.html",
+   "before": "4669769dc90ae2d6280f046963dfe5d5c9eed57251b39c78ff8d2a009a205899",
+   "after": "460c8cfe456db693e0bf5086f35cde6673a49152de250972054c706dc8c8b078"
+  },
+  {
+   "path": "sitemap.xml",
+   "before": "5f99e3ba1ea2cf31650168bb4a08046883096558ba3fedd15eb45b2a9d3e6ca2",
+   "after": "814e7c623de16665ccd1080e383ac06bf862042db278e9ee887e45fd56ffa7d9"
+  }
+ ],
+ "no_clobber_rename_verified": true,
+ "atomic_replace_verified": true,
+ "attempted": [
+  "ai-futures/gansu-ai-bid-collusion-screening-r1/index.html",
+  "ai-futures/forecasts/index.html",
+  "ai-futures/rss.xml",
+  "sitemap.xml",
+  "ai-futures/index.html",
+  "index.html"
+ ],
+ "finished_utc": "2026-12-30T05:15:17Z"
+}
