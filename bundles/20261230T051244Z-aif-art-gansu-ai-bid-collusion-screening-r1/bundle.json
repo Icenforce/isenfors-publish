@@ -1,0 +1,44 @@
+{
+  "id": "20261230T051244Z-aif-art-gansu-ai-bid-collusion-screening-r1",
+  "mode": "aif-art-v1",
+  "art_slug": "gansu-ai-bid-collusion-screening-r1",
+  "files": [
+    {
+      "path": "ai-futures/gansu-ai-bid-collusion-screening-r1/index.html",
+      "sha256": "5ad3a6582fb7e41a5143d6493bb86e704a10db354e16629e134a52aef8fbff5b",
+      "size": 10893
+    },
+    {
+      "path": "ai-futures/gansu-ai-bid-collusion-screening-r1/bild-1.jpg",
+      "sha256": "020f18d798cd9e3df60196487ed3e25382fa976bb3be5ba003473c4c5cc72e05",
+      "size": 210832
+    }
+  ],
+  "chunks": [
+    "part-000.b64",
+    "part-001.b64",
+    "part-002.b64",
+    "part-003.b64",
+    "part-004.b64",
+    "part-005.b64",
+    "part-006.b64",
+    "part-007.b64",
+    "part-008.b64",
+    "part-009.b64",
+    "part-010.b64",
+    "part-011.b64",
+    "part-012.b64",
+    "part-013.b64",
+    "part-014.b64"
+  ],
+  "tgz_sha256": "b984dcb494f0c5af1334712ae5b04ab98fc3da60e61d5a61b20f2b7d2789183c",
+  "tgz_bytes": 215819,
+  "expected_before": {
+    "ai-futures/gansu-ai-bid-collusion-screening-r1/index.html": "1aa330f5f483f57779961c5e68742c793b9c1011a216279b889b3e11e2da53e8",
+    "ai-futures/gansu-ai-bid-collusion-screening-r1/bild-1.jpg": null
+  },
+  "recovery_anchor": {
+    "path": "ai-futures/aragon-ai-scribe-documentation-time-r1/index.html",
+    "sha256": "b485520d935e5f9302ccc875ea336c5223bf5cc46a30685a36643e215327c38a"
+  }
+}
