@@ -1,0 +1,83 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20261231T051712Z-aif-korea-school-ai-assessment-stages-r1",
+ "run_id": "52907597411",
+ "started_utc": "2026-12-31T05:19:22Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/korea-school-ai-assessment-stages-r1/index.html",
+   "sha256": "31f042559db09a8f3e14e5df577ad66800edc0decacfd3abb65dbb97ade66ed6"
+  },
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "sha256": "dcbeb6b840ec6880ddfcba2bc0779f647ec6436860609d2676ec23ed57a62e82"
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "sha256": "512cde4ada147e4dfea5fa5f2709745caa80219c069bcebf61bfc9d77df38e58"
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "50a07ee9b9303db8c130b90cfee0069d225434168760c638095779625cb83505"
+  },
+  {
+   "path": "ai-futures/index.html",
+   "sha256": "b1052f6d4ad772ca04e4a9bd2c3082c9e4105f90c0e7a6d2f10efa94e8734240"
+  },
+  {
+   "path": "index.html",
+   "sha256": "bf4123cabc75df1c35ed5299e0fe4a71098b9d66d8455e6bf74a98b248a2615c"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "preconditions_verified": true,
+ "recovery_inventory": [
+  {
+   "path": "ai-futures/forecasts/index.html",
+   "before": "09ee73d79ec58ab714409222501d006ac8700d1900f380b7f8b34a678bd1fbf4",
+   "after": "dcbeb6b840ec6880ddfcba2bc0779f647ec6436860609d2676ec23ed57a62e82"
+  },
+  {
+   "path": "ai-futures/index.html",
+   "before": "6de430db0452da4ba7b35112137b1659ffee6006b23900a2bf456758dde4c363",
+   "after": "b1052f6d4ad772ca04e4a9bd2c3082c9e4105f90c0e7a6d2f10efa94e8734240"
+  },
+  {
+   "path": "ai-futures/korea-school-ai-assessment-stages-r1/index.html",
+   "before": null,
+   "after": "31f042559db09a8f3e14e5df577ad66800edc0decacfd3abb65dbb97ade66ed6"
+  },
+  {
+   "path": "ai-futures/rss.xml",
+   "before": "2dd695b9aee49650c91b6c832c33f0fe04c4925fdb1e8d70f5bf190bf601d936",
+   "after": "512cde4ada147e4dfea5fa5f2709745caa80219c069bcebf61bfc9d77df38e58"
+  },
+  {
+   "path": "index.html",
+   "before": "460c8cfe456db693e0bf5086f35cde6673a49152de250972054c706dc8c8b078",
+   "after": "bf4123cabc75df1c35ed5299e0fe4a71098b9d66d8455e6bf74a98b248a2615c"
+  },
+  {
+   "path": "sitemap.xml",
+   "before": "814e7c623de16665ccd1080e383ac06bf862042db278e9ee887e45fd56ffa7d9",
+   "after": "50a07ee9b9303db8c130b90cfee0069d225434168760c638095779625cb83505"
+  }
+ ],
+ "no_clobber_rename_verified": true,
+ "atomic_replace_verified": true,
+ "attempted": [
+  "ai-futures/korea-school-ai-assessment-stages-r1/index.html",
+  "ai-futures/forecasts/index.html",
+  "ai-futures/rss.xml",
+  "sitemap.xml",
+  "ai-futures/index.html",
+  "index.html"
+ ],
+ "finished_utc": "2026-12-31T05:20:30Z"
+}
