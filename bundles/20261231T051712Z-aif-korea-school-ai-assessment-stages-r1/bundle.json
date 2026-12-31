@@ -1,0 +1,58 @@
+{
+  "id": "20261231T051712Z-aif-korea-school-ai-assessment-stages-r1",
+  "mode": "aif-scoped-v2",
+  "files": [
+    {
+      "path": "ai-futures/forecasts/index.html",
+      "sha256": "dcbeb6b840ec6880ddfcba2bc0779f647ec6436860609d2676ec23ed57a62e82",
+      "size": 198392
+    },
+    {
+      "path": "ai-futures/index.html",
+      "sha256": "b1052f6d4ad772ca04e4a9bd2c3082c9e4105f90c0e7a6d2f10efa94e8734240",
+      "size": 49102
+    },
+    {
+      "path": "ai-futures/korea-school-ai-assessment-stages-r1/index.html",
+      "sha256": "31f042559db09a8f3e14e5df577ad66800edc0decacfd3abb65dbb97ade66ed6",
+      "size": 10133
+    },
+    {
+      "path": "ai-futures/rss.xml",
+      "sha256": "512cde4ada147e4dfea5fa5f2709745caa80219c069bcebf61bfc9d77df38e58",
+      "size": 58298
+    },
+    {
+      "path": "index.html",
+      "sha256": "bf4123cabc75df1c35ed5299e0fe4a71098b9d66d8455e6bf74a98b248a2615c",
+      "size": 8591
+    },
+    {
+      "path": "sitemap.xml",
+      "sha256": "50a07ee9b9303db8c130b90cfee0069d225434168760c638095779625cb83505",
+      "size": 10057
+    }
+  ],
+  "chunks": [
+    "part-000.b64",
+    "part-001.b64",
+    "part-002.b64",
+    "part-003.b64",
+    "part-004.b64",
+    "part-005.b64"
+  ],
+  "tgz_sha256": "bc92f0838d91b715bc53f3bc54b106a31c86810dcd72cb7b1d5a460037515eb2",
+  "tgz_bytes": 79376,
+  "expected_before": {
+    "index.html": "460c8cfe456db693e0bf5086f35cde6673a49152de250972054c706dc8c8b078",
+    "ai-futures/index.html": "6de430db0452da4ba7b35112137b1659ffee6006b23900a2bf456758dde4c363",
+    "ai-futures/rss.xml": "2dd695b9aee49650c91b6c832c33f0fe04c4925fdb1e8d70f5bf190bf601d936",
+    "ai-futures/forecasts/index.html": "09ee73d79ec58ab714409222501d006ac8700d1900f380b7f8b34a678bd1fbf4",
+    "sitemap.xml": "814e7c623de16665ccd1080e383ac06bf862042db278e9ee887e45fd56ffa7d9",
+    "ai-futures/korea-school-ai-assessment-stages-r1/index.html": null
+  },
+  "recovery_anchor": {
+    "path": "ai-futures/gansu-ai-bid-collusion-screening-r1/index.html",
+    "sha256": "5ad3a6582fb7e41a5143d6493bb86e704a10db354e16629e134a52aef8fbff5b"
+  }
+}
