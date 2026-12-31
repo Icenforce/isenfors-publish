@@ -1,0 +1,11 @@
+{
+ "status": "FAILED",
+ "bundle": "20261231T051723Z-aif-art-korea-school-ai-assessment-stages-r1",
+ "run_id": "52907950339",
+ "started_utc": "2026-12-31T05:22:03Z",
+ "uploaded": [],
+ "reason": "sftp error: SSHException",
+ "check_only": false,
+ "root_secret_set": false,
+ "finished_utc": "2026-12-31T05:24:17Z"
+}
