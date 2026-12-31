@@ -1,0 +1,43 @@
+{
+  "id": "20261231T051723Z-aif-art-korea-school-ai-assessment-stages-r1",
+  "mode": "aif-art-v1",
+  "art_slug": "korea-school-ai-assessment-stages-r1",
+  "files": [
+    {
+      "path": "ai-futures/korea-school-ai-assessment-stages-r1/index.html",
+      "sha256": "5063f7092f61967cdc724fb429005d351b6ff56f6f2320b6da4e94bce6b2a446",
+      "size": 10807
+    },
+    {
+      "path": "ai-futures/korea-school-ai-assessment-stages-r1/bild-1.jpg",
+      "sha256": "e50b2bffdfdfdc392d1cca8f76182dcf806ca8695e517b3d0b7e6f3063639f8e",
+      "size": 204339
+    }
+  ],
+  "chunks": [
+    "part-000.b64",
+    "part-001.b64",
+    "part-002.b64",
+    "part-003.b64",
+    "part-004.b64",
+    "part-005.b64",
+    "part-006.b64",
+    "part-007.b64",
+    "part-008.b64",
+    "part-009.b64",
+    "part-010.b64",
+    "part-011.b64",
+    "part-012.b64",
+    "part-013.b64"
+  ],
+  "tgz_sha256": "f126db7fafa0d737f983245427fb69f09e00b090bf023e65f0966f72fda2c865",
+  "tgz_bytes": 209360,
+  "expected_before": {
+    "ai-futures/korea-school-ai-assessment-stages-r1/index.html": "31f042559db09a8f3e14e5df577ad66800edc0decacfd3abb65dbb97ade66ed6",
+    "ai-futures/korea-school-ai-assessment-stages-r1/bild-1.jpg": null
+  },
+  "recovery_anchor": {
+    "path": "ai-futures/gansu-ai-bid-collusion-screening-r1/index.html",
+    "sha256": "5ad3a6582fb7e41a5143d6493bb86e704a10db354e16629e134a52aef8fbff5b"
+  }
+}
