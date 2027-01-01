@@ -1,0 +1,34 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20270101T165207Z-motun-page-build39-time",
+ "run_id": "53168882479",
+ "started_utc": "2027-01-01T16:52:18Z",
+ "uploaded": [
+  {
+   "path": "games/motun/index.html",
+   "sha256": "b4625d7fee06e44356256a5e4cdec91137634c8d439d8b84275f2578458afcaf"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "pictures": [],
+ "recovery_inventory": [
+  {
+   "path": "games/motun/index.html",
+   "before": "bda3c2cd133b5d3183ebdee981cf865f8f35f8dfc4deb376ad6bcb49df9605da",
+   "after": "b4625d7fee06e44356256a5e4cdec91137634c8d439d8b84275f2578458afcaf"
+  }
+ ],
+ "preconditions_verified": true,
+ "atomic_replace_verified": true,
+ "attempted": [
+  "games/motun/index.html"
+ ],
+ "cleanup_pending": false,
+ "finished_utc": "2027-01-01T16:52:26Z"
+}
