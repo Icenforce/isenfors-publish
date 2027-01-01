@@ -1,0 +1,18 @@
+{
+  "id": "20270101T165207Z-motun-page-build39-time",
+  "mode": "motun-page-update-v1",
+  "files": [
+    {
+      "path": "games/motun/index.html",
+      "size": 9760,
+      "sha256": "b4625d7fee06e44356256a5e4cdec91137634c8d439d8b84275f2578458afcaf"
+    }
+  ],
+  "tgz_sha256": "9047832fa8d7da39f043229933524addbb4efbe24b875290b4ae5554b200ef6e",
+  "chunks": [
+    "part-000.b64"
+  ],
+  "expected_before": {
+    "games/motun/index.html": "bda3c2cd133b5d3183ebdee981cf865f8f35f8dfc4deb376ad6bcb49df9605da"
+  }
+}
