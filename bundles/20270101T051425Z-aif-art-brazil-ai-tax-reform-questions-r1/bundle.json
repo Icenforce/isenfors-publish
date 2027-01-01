@@ -1,0 +1,51 @@
+{
+  "id": "20270101T051425Z-aif-art-brazil-ai-tax-reform-questions-r1",
+  "mode": "aif-art-v1",
+  "art_slug": "brazil-ai-tax-reform-questions-r1",
+  "files": [
+    {
+      "path": "ai-futures/brazil-ai-tax-reform-questions-r1/index.html",
+      "sha256": "cf0dea97dc56d6f8cfbae8a4199a90402b354cd078d18770af5fff849d75a2ed",
+      "size": 11112
+    },
+    {
+      "path": "ai-futures/brazil-ai-tax-reform-questions-r1/bild-1.jpg",
+      "sha256": "3c8231cee10716d5daafea7c717aca0f9412ee10dc0a803c9d5ecdcd9d6e5d51",
+      "size": 317187
+    }
+  ],
+  "chunks": [
+    "part-000.b64",
+    "part-001.b64",
+    "part-002.b64",
+    "part-003.b64",
+    "part-004.b64",
+    "part-005.b64",
+    "part-006.b64",
+    "part-007.b64",
+    "part-008.b64",
+    "part-009.b64",
+    "part-010.b64",
+    "part-011.b64",
+    "part-012.b64",
+    "part-013.b64",
+    "part-014.b64",
+    "part-015.b64",
+    "part-016.b64",
+    "part-017.b64",
+    "part-018.b64",
+    "part-019.b64",
+    "part-020.b64",
+    "part-021.b64"
+  ],
+  "tgz_sha256": "e6dd7c6b259207ff19f08629cf854a4c97e57ee34b4d400ff95f8053b2378896",
+  "tgz_bytes": 322319,
+  "expected_before": {
+    "ai-futures/brazil-ai-tax-reform-questions-r1/index.html": "5ac8a72289e00564dcdf903aa5a95a4f2c6dff2d22b072c7beec8c8b3a7bd5b0",
+    "ai-futures/brazil-ai-tax-reform-questions-r1/bild-1.jpg": null
+  },
+  "recovery_anchor": {
+    "path": "ai-futures/korea-school-ai-assessment-stages-r1/index.html",
+    "sha256": "31f042559db09a8f3e14e5df577ad66800edc0decacfd3abb65dbb97ade66ed6"
+  }
+}
