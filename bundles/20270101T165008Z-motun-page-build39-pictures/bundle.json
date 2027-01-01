@@ -1,0 +1,76 @@
+{
+  "id": "20270101T165008Z-motun-page-build39-pictures",
+  "mode": "motun-page-update-v1",
+  "files": [
+    {
+      "path": "games/motun/index.html",
+      "size": 9737,
+      "sha256": "bda3c2cd133b5d3183ebdee981cf865f8f35f8dfc4deb376ad6bcb49df9605da"
+    },
+    {
+      "path": "games/motun/hero-build39-1024.webp",
+      "size": 115362,
+      "sha256": "c92598fdfb9d6bd4d2d0dd7ca1300c1174fe8dd2fdfcfb8fa9b6fcfef1bd306d"
+    },
+    {
+      "path": "games/motun/hero-build39.webp",
+      "size": 369486,
+      "sha256": "c6b6b3ef63f9e320d7d4a0b7780ab942e506db1a349fd920c80f250f11bf3561"
+    },
+    {
+      "path": "games/motun/og-build39.jpg",
+      "size": 215482,
+      "sha256": "9e3f58e223a72632423e3903439b566632d92dd82e45ccf66ec46f32b82e0181"
+    },
+    {
+      "path": "games/motun/shot-chloris-build39-640.webp",
+      "size": 67362,
+      "sha256": "bc7ef2f93284c7241ded9ca3d691ab761becc286348fe7fe9af64837cbeac0c1"
+    },
+    {
+      "path": "games/motun/shot-chloris-build39.webp",
+      "size": 247242,
+      "sha256": "33d27955dccac8d269a7623a830ebd65c1e1ebada6996c670b145eec11cff986"
+    },
+    {
+      "path": "games/motun/shot-frozen-hall-build39-640.webp",
+      "size": 32474,
+      "sha256": "e4df343ff89e7783c337992706b8ef7ab85ab6ba01d304d95e56fbc59c09bc4d"
+    },
+    {
+      "path": "games/motun/shot-frozen-hall-build39.webp",
+      "size": 89076,
+      "sha256": "b0ad5d2572f4e2abe1c86f3c3e456def1177c6c5895add319f7eb211f7f981f8"
+    },
+    {
+      "path": "games/motun/shot-lagoon-build39-640.webp",
+      "size": 36496,
+      "sha256": "076392a0e8845923a24f109253d3d72b3ae8d54107fc0ba185a8b8c5817a2684"
+    },
+    {
+      "path": "games/motun/shot-lagoon-build39.webp",
+      "size": 108068,
+      "sha256": "9d2762076e8a220276f8f88cec4ff01d8acd9d30335d8c1bf9d6135c8987fc68"
+    }
+  ],
+  "tgz_sha256": "cbd246f80f4cbe64a89ca354eaf15f0a98bb197b7ef95dbe72406b6f8c82caec",
+  "chunks": [
+    "part-000.b64",
+    "part-001.b64",
+    "part-002.b64",
+    "part-003.b64",
+    "part-004.b64"
+  ],
+  "expected_before": {
+    "games/motun/index.html": "476822ae7c965a05a183d5676bec776364917d085f83bcb2d4d32a77f3af2233",
+    "games/motun/hero-build39-1024.webp": null,
+    "games/motun/hero-build39.webp": null,
+    "games/motun/og-build39.jpg": null,
+    "games/motun/shot-chloris-build39-640.webp": null,
+    "games/motun/shot-chloris-build39.webp": null,
+    "games/motun/shot-frozen-hall-build39-640.webp": null,
+    "games/motun/shot-frozen-hall-build39.webp": null,
+    "games/motun/shot-lagoon-build39-640.webp": null,
+    "games/motun/shot-lagoon-build39.webp": null
+  }
+}
