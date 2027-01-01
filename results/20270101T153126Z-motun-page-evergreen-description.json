@@ -1,0 +1,33 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20270101T153126Z-motun-page-evergreen-description",
+ "run_id": "53159245249",
+ "started_utc": "2027-01-01T15:32:08Z",
+ "uploaded": [
+  {
+   "path": "games/motun/index.html",
+   "sha256": "943e1596acea50c8d16259e9d028cd82fd842ef593a890e0ab2ab54d92cb4702"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "recovery_inventory": [
+  {
+   "path": "games/motun/index.html",
+   "before": "c90004a6c8a93d4d58e35810302edca879e24d55653808349013affeb6cc0c02",
+   "after": "943e1596acea50c8d16259e9d028cd82fd842ef593a890e0ab2ab54d92cb4702"
+  }
+ ],
+ "preconditions_verified": true,
+ "atomic_replace_verified": true,
+ "attempted": [
+  "games/motun/index.html"
+ ],
+ "cleanup_pending": false,
+ "finished_utc": "2027-01-01T15:32:21Z"
+}
