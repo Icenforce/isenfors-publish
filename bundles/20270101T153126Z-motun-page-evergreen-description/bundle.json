@@ -1,0 +1,18 @@
+{
+  "id": "20270101T153126Z-motun-page-evergreen-description",
+  "mode": "motun-page-update-v1",
+  "files": [
+    {
+      "path": "games/motun/index.html",
+      "size": 8653,
+      "sha256": "943e1596acea50c8d16259e9d028cd82fd842ef593a890e0ab2ab54d92cb4702"
+    }
+  ],
+  "tgz_sha256": "54ee2813fa78a1509e235a7fcdf3c529ad9b26e3ee44549d16fe104b6fb1735d",
+  "chunks": [
+    "part-000.b64"
+  ],
+  "expected_before": {
+    "games/motun/index.html": "c90004a6c8a93d4d58e35810302edca879e24d55653808349013affeb6cc0c02"
+  }
+}
