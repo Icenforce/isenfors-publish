@@ -1,0 +1,43 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20270101T051425Z-aif-art-brazil-ai-tax-reform-questions-r1",
+ "run_id": "53093498579",
+ "started_utc": "2027-01-01T05:18:19Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/brazil-ai-tax-reform-questions-r1/bild-1.jpg",
+   "sha256": "3c8231cee10716d5daafea7c717aca0f9412ee10dc0a803c9d5ecdcd9d6e5d51"
+  },
+  {
+   "path": "ai-futures/brazil-ai-tax-reform-questions-r1/index.html",
+   "sha256": "cf0dea97dc56d6f8cfbae8a4199a90402b354cd078d18770af5fff849d75a2ed"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "preconditions_verified": true,
+ "recovery_inventory": [
+  {
+   "path": "ai-futures/brazil-ai-tax-reform-questions-r1/bild-1.jpg",
+   "before": null,
+   "after": "3c8231cee10716d5daafea7c717aca0f9412ee10dc0a803c9d5ecdcd9d6e5d51"
+  },
+  {
+   "path": "ai-futures/brazil-ai-tax-reform-questions-r1/index.html",
+   "before": "5ac8a72289e00564dcdf903aa5a95a4f2c6dff2d22b072c7beec8c8b3a7bd5b0",
+   "after": "cf0dea97dc56d6f8cfbae8a4199a90402b354cd078d18770af5fff849d75a2ed"
+  }
+ ],
+ "no_clobber_rename_verified": true,
+ "atomic_replace_verified": true,
+ "attempted": [
+  "ai-futures/brazil-ai-tax-reform-questions-r1/bild-1.jpg",
+  "ai-futures/brazil-ai-tax-reform-questions-r1/index.html"
+ ],
+ "finished_utc": "2027-01-01T05:18:53Z"
+}
