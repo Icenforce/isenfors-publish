@@ -1,0 +1,43 @@
+{
+  "id": "20270102T052158Z-aif-art-japan-municipal-ai-breach-notices-r1",
+  "mode": "aif-art-v1",
+  "art_slug": "japan-municipal-ai-breach-notices-r1",
+  "files": [
+    {
+      "path": "ai-futures/japan-municipal-ai-breach-notices-r1/index.html",
+      "sha256": "e5cc8fc7a63e401bc646571cb4536e7fec2a86808054dcc590b477c32de13c35",
+      "size": 10822
+    },
+    {
+      "path": "ai-futures/japan-municipal-ai-breach-notices-r1/bild-1.jpg",
+      "sha256": "ff35d877f6ee1cdfd3f8e86a5f950f57e30c2abac577d930fdfd0a7ccd900c22",
+      "size": 199052
+    }
+  ],
+  "chunks": [
+    "part-000.b64",
+    "part-001.b64",
+    "part-002.b64",
+    "part-003.b64",
+    "part-004.b64",
+    "part-005.b64",
+    "part-006.b64",
+    "part-007.b64",
+    "part-008.b64",
+    "part-009.b64",
+    "part-010.b64",
+    "part-011.b64",
+    "part-012.b64",
+    "part-013.b64"
+  ],
+  "tgz_sha256": "6fa31c1c594465a2c0538db34f1ce1c38dc9e224be2759c3d7e1368aa64ea7c0",
+  "tgz_bytes": 204108,
+  "expected_before": {
+    "ai-futures/japan-municipal-ai-breach-notices-r1/index.html": "89a3faa523a83581764d898910a46a9b9083bb8c30bf32ff6a8d15e5d47428bf",
+    "ai-futures/japan-municipal-ai-breach-notices-r1/bild-1.jpg": null
+  },
+  "recovery_anchor": {
+    "path": "ai-futures/brazil-ai-tax-reform-questions-r1/index.html",
+    "sha256": "cf0dea97dc56d6f8cfbae8a4199a90402b354cd078d18770af5fff849d75a2ed"
+  }
+}
