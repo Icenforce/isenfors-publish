@@ -1,0 +1,43 @@
+{
+ "status": "UPLOADED",
+ "bundle": "20270102T052158Z-aif-art-japan-municipal-ai-breach-notices-r1",
+ "run_id": "53253940805",
+ "started_utc": "2027-01-02T05:25:25Z",
+ "uploaded": [
+  {
+   "path": "ai-futures/japan-municipal-ai-breach-notices-r1/bild-1.jpg",
+   "sha256": "ff35d877f6ee1cdfd3f8e86a5f950f57e30c2abac577d930fdfd0a7ccd900c22"
+  },
+  {
+   "path": "ai-futures/japan-municipal-ai-breach-notices-r1/index.html",
+   "sha256": "e5cc8fc7a63e401bc646571cb4536e7fec2a86808054dcc590b477c32de13c35"
+  }
+ ],
+ "reason": null,
+ "check_only": false,
+ "root_secret_set": false,
+ "hostkey_pinned": true,
+ "login_ok": true,
+ "root_autodetected": true,
+ "root_confirmed": true,
+ "preconditions_verified": true,
+ "recovery_inventory": [
+  {
+   "path": "ai-futures/japan-municipal-ai-breach-notices-r1/bild-1.jpg",
+   "before": null,
+   "after": "ff35d877f6ee1cdfd3f8e86a5f950f57e30c2abac577d930fdfd0a7ccd900c22"
+  },
+  {
+   "path": "ai-futures/japan-municipal-ai-breach-notices-r1/index.html",
+   "before": "89a3faa523a83581764d898910a46a9b9083bb8c30bf32ff6a8d15e5d47428bf",
+   "after": "e5cc8fc7a63e401bc646571cb4536e7fec2a86808054dcc590b477c32de13c35"
+  }
+ ],
+ "no_clobber_rename_verified": true,
+ "atomic_replace_verified": true,
+ "attempted": [
+  "ai-futures/japan-municipal-ai-breach-notices-r1/bild-1.jpg",
+  "ai-futures/japan-municipal-ai-breach-notices-r1/index.html"
+ ],
+ "finished_utc": "2027-01-02T05:25:44Z"
+}
