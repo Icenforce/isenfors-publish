@@ -1,0 +1,58 @@
+{
+  "id": "20270102T052057Z-aif-japan-municipal-ai-breach-notices-r1",
+  "mode": "aif-scoped-v2",
+  "files": [
+    {
+      "path": "ai-futures/forecasts/index.html",
+      "sha256": "ec5995c977d91802a4aa2d66704a71298bf925d82f129c13064a6218240e8d1b",
+      "size": 203403
+    },
+    {
+      "path": "ai-futures/index.html",
+      "sha256": "ef6f25cf4900ed87929b74220551985eecca59e103602159ec90e465b9ca84e6",
+      "size": 49963
+    },
+    {
+      "path": "ai-futures/japan-municipal-ai-breach-notices-r1/index.html",
+      "sha256": "89a3faa523a83581764d898910a46a9b9083bb8c30bf32ff6a8d15e5d47428bf",
+      "size": 10224
+    },
+    {
+      "path": "ai-futures/rss.xml",
+      "sha256": "9e13f1f4b5035cb467086bb23f722578037f1f799f68bea52559b98dd0bf9078",
+      "size": 59480
+    },
+    {
+      "path": "index.html",
+      "sha256": "17a6e283ed54f56e47dc7b26cc07f15374bc1722252cc796a8359767f52c32c6",
+      "size": 8559
+    },
+    {
+      "path": "sitemap.xml",
+      "sha256": "2aefb1c2ff3c229b89d24ffa26ef431398f970999bf8268a46cbb19829d63042",
+      "size": 10234
+    }
+  ],
+  "chunks": [
+    "part-000.b64",
+    "part-001.b64",
+    "part-002.b64",
+    "part-003.b64",
+    "part-004.b64",
+    "part-005.b64"
+  ],
+  "tgz_sha256": "61784038b2ac4ea7d024795d9ea8794269220b2861245373765e84cb704e91bb",
+  "tgz_bytes": 81138,
+  "expected_before": {
+    "index.html": "d573235852084ac60bff9af7e5c61ae1ca06a722d7ee6a6507be703b95c48479",
+    "ai-futures/index.html": "2787a3ffb2fa388d28c256db37d7111c2a4443662a2f0a04a8aa9f52cb4a5a2d",
+    "ai-futures/rss.xml": "4cff38fc9e423edd1bcf921e5d85f8745613b33f6d6216a27a240b5147adc1ca",
+    "ai-futures/forecasts/index.html": "d2cdecb5b7d727314b092d1a508654d8e122c4c56bd2e746a7601a6d751f3c93",
+    "sitemap.xml": "389ce1bd94171d622c3e9056517859f2468fdd840a54ca23c4d746c5bae5acf4",
+    "ai-futures/japan-municipal-ai-breach-notices-r1/index.html": null
+  },
+  "recovery_anchor": {
+    "path": "ai-futures/brazil-ai-tax-reform-questions-r1/index.html",
+    "sha256": "cf0dea97dc56d6f8cfbae8a4199a90402b354cd078d18770af5fff849d75a2ed"
+  }
+}
